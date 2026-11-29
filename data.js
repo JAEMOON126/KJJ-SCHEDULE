@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-11-29T04:06:04.949Z",
+  "checkedAt": "2026-11-29T10:06:05.080Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -16,10 +16,10 @@ window.YT_DATA = {
       "name": "梦露 DreamyRoad · 微博",
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
-      "hasNew": false,
-      "latest": "金在中💚 #金在中# 【梦路中字】[补档] 261128 JAEFANS Event Bright Starts in",
-      "latestTime": "11-28 11:58",
-      "updatedAt": "2026-11-28T04:05:30.939Z"
+      "hasNew": true,
+      "latest": "金在中 💚 261129 #金在中# ins story② & X更新： 走吧!!!!感觉会很好玩 要不要去给我的朋友",
+      "latestTime": "3小时前",
+      "updatedAt": "2026-11-29T10:05:30.321Z"
     },
     {
       "id": "yinfu_weibo",
@@ -69,7 +69,7 @@ window.YT_DATA = {
       "hasNew": true,
       "latest": "01:05:55 【金在中】【梦路中字】[补档] JAEFANS Event Bright Starts in Japa",
       "latestTime": "昨天 11:27 · 投稿了视频",
-      "updatedAt": "2026-11-29T04:05:48.819Z"
+      "updatedAt": "2026-11-29T10:05:49.612Z"
     },
     {
       "id": "jj_instagram",
