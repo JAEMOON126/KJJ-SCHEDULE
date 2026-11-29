@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-11-28T10:06:08.952Z",
+  "checkedAt": "2026-11-29T04:06:04.949Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -18,7 +18,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "金在中💚 #金在中# 【梦路中字】[补档] 261128 JAEFANS Event Bright Starts in",
-      "latestTime": "6小时前",
+      "latestTime": "11-28 11:58",
       "updatedAt": "2026-11-28T04:05:30.939Z"
     },
     {
@@ -38,7 +38,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –」 2",
-      "latestTime": "7小时前",
+      "latestTime": "11-28 11:06",
       "updatedAt": "2026-11-28T04:05:41.368Z"
     },
     {
@@ -68,8 +68,8 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": true,
       "latest": "01:05:55 【金在中】【梦路中字】[补档] JAEFANS Event Bright Starts in Japa",
-      "latestTime": "6小时前 · 投稿了视频",
-      "updatedAt": "2026-11-28T10:05:51.724Z"
+      "latestTime": "昨天 11:27 · 投稿了视频",
+      "updatedAt": "2026-11-29T04:05:48.819Z"
     },
     {
       "id": "jj_instagram",
