@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-11-29T10:06:05.080Z",
+  "checkedAt": "2026-11-30T04:06:05.255Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 💚 261129 #金在中# ins story② & X更新： 走吧!!!!感觉会很好玩 要不要去给我的朋友",
-      "latestTime": "3小时前",
-      "updatedAt": "2026-11-29T10:05:30.321Z"
+      "latest": "金在中 💚 261130 #金在中# 韩媒新闻图 @金在中_Official @JJ860126JJ",
+      "latestTime": "19分钟前",
+      "updatedAt": "2026-11-30T04:05:30.048Z"
     },
     {
       "id": "yinfu_weibo",
@@ -67,9 +67,9 @@ window.YT_DATA = {
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
       "hasNew": true,
-      "latest": "01:05:55 【金在中】【梦路中字】[补档] JAEFANS Event Bright Starts in Japa",
-      "latestTime": "昨天 11:27 · 投稿了视频",
-      "updatedAt": "2026-11-29T10:05:49.612Z"
+      "latest": "47:31 【金在中】【梦路中字】[补档] 日综 下9菜的story ：对女性不经意温柔大赛 (231103) 240 ",
+      "latestTime": "1小时前 · 投稿了视频",
+      "updatedAt": "2026-11-30T04:05:49.466Z"
     },
     {
       "id": "jj_instagram",
