@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-01T04:06:03.757Z",
+  "checkedAt": "2026-12-01T10:06:10.543Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 💚 #金在中# 261201 JAEJOONG JAPAN OFFICIAL SITE (Jaefans)官网",
-      "latestTime": "39分钟前",
-      "updatedAt": "2026-12-01T04:05:27.101Z"
+      "latest": "金在中 💚 261201 #金在中# ins story②更新 @金在中_Official @JJ860126JJ",
+      "latestTime": "33分钟前",
+      "updatedAt": "2026-12-01T10:05:30.994Z"
     },
     {
       "id": "yinfu_weibo",
@@ -36,10 +36,10 @@ window.YT_DATA = {
       "name": "iNKODE · 官方微博",
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
-      "hasNew": false,
-      "latest": "LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –」 2",
-      "latestTime": "11-28 11:06",
-      "updatedAt": "2026-11-28T04:05:41.368Z"
+      "hasNew": true,
+      "latest": "🎥[#在中来啦#] 啊，一点都不期待下班 @金在中_Official 金在中 #KIMJAEJOONG# #金在中# ",
+      "latestTime": "1小时前",
+      "updatedAt": "2026-12-01T10:05:41.879Z"
     },
     {
       "id": "jj_chaohua",
@@ -56,10 +56,10 @@ window.YT_DATA = {
       "name": "金在中 本人 · B站",
       "url": "https://space.bilibili.com/693071922",
       "status": "ok",
-      "hasNew": false,
-      "latest": "00:31 【金在中】恋爱的条件 - 在中 - 听听看吧 #金在中 #KIMJAEJOONG Copyrights 20",
-      "latestTime": "11月23日 · 投稿了视频",
-      "updatedAt": "2026-11-24T04:05:46.699Z"
+      "hasNew": true,
+      "latest": "00:17 【金在中】啊，一点都不期待下班 #金在中 #KIMJAEJOONG Copyrights 2026 ⓒ iN",
+      "latestTime": "1小时前 · 投稿了视频",
+      "updatedAt": "2026-12-01T10:05:46.986Z"
     },
     {
       "id": "dreamyroad_bili",
@@ -67,19 +67,19 @@ window.YT_DATA = {
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
       "hasNew": true,
-      "latest": "47:31 【金在中】【梦路中字】[补档] 日综 下9菜的story ：对女性不经意温柔大赛 (231103) 1402",
+      "latest": "47:31 【金在中】【梦路中字】[补档] 日综 下9菜的story ：对女性不经意温柔大赛 (231103) 1536",
       "latestTime": "昨天 10:10 · 投稿了视频",
-      "updatedAt": "2026-12-01T04:05:47.165Z"
+      "updatedAt": "2026-12-01T10:05:51.918Z"
     },
     {
       "id": "jj_instagram",
       "name": "金在中 · Instagram",
       "url": "https://www.instagram.com/jj_1986_jj",
       "status": "ok",
-      "hasNew": false,
-      "latest": "最新帖 DgMG7N3IPf4",
+      "hasNew": true,
+      "latest": "最新帖 DgZNuXeoE1G",
       "latestTime": null,
-      "updatedAt": "2026-11-26T04:05:57.123Z"
+      "updatedAt": "2026-12-01T10:05:58.723Z"
     },
     {
       "id": "jj_weverse",
@@ -96,7 +96,7 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "2026.12.01TOPICS HAPPY 9th ANNIVERSARY! JAEFANS設立9周年！☆MESSAG",
       "latestTime": null,
       "updatedAt": "2026-12-01T04:05:59.320Z"
