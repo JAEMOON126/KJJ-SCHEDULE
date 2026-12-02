@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-01T10:06:10.543Z",
+  "checkedAt": "2026-12-02T04:06:10.346Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 💚 261201 #金在中# ins story②更新 @金在中_Official @JJ860126JJ",
-      "latestTime": "33分钟前",
-      "updatedAt": "2026-12-01T10:05:30.994Z"
+      "latest": "金在中🍦 @iNKODEofficial: 🎥[#在中来啦#] KIM JAE JOONG 2027 SEASON'",
+      "latestTime": "1小时前",
+      "updatedAt": "2026-12-02T04:05:34.411Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "🎥[#在中来啦#] 啊，一点都不期待下班 @金在中_Official 金在中 #KIMJAEJOONG# #金在中# ",
+      "latest": "🎥[#在中来啦#] KIM JAE JOONG 2027 SEASON'S GREETINGS : UNFREEZE ",
       "latestTime": "1小时前",
-      "updatedAt": "2026-12-01T10:05:41.879Z"
+      "updatedAt": "2026-12-02T04:05:44.842Z"
     },
     {
       "id": "jj_chaohua",
@@ -57,9 +57,9 @@ window.YT_DATA = {
       "url": "https://space.bilibili.com/693071922",
       "status": "ok",
       "hasNew": true,
-      "latest": "00:17 【金在中】啊，一点都不期待下班 #金在中 #KIMJAEJOONG Copyrights 2026 ⓒ iN",
+      "latest": "00:44 【金在中】KIM JAE JOONG 2027 SEASON'S GREETINGS: UNFREEZE C",
       "latestTime": "1小时前 · 投稿了视频",
-      "updatedAt": "2026-12-01T10:05:46.986Z"
+      "updatedAt": "2026-12-02T04:05:50.565Z"
     },
     {
       "id": "dreamyroad_bili",
@@ -67,16 +67,16 @@ window.YT_DATA = {
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
       "hasNew": true,
-      "latest": "47:31 【金在中】【梦路中字】[补档] 日综 下9菜的story ：对女性不经意温柔大赛 (231103) 1536",
-      "latestTime": "昨天 10:10 · 投稿了视频",
-      "updatedAt": "2026-12-01T10:05:51.918Z"
+      "latest": "47:31 【金在中】【梦路中字】[补档] 日综 下9菜的story ：对女性不经意温柔大赛 (231103) 1820",
+      "latestTime": "2天前 · 投稿了视频",
+      "updatedAt": "2026-12-02T04:05:54.499Z"
     },
     {
       "id": "jj_instagram",
       "name": "金在中 · Instagram",
       "url": "https://www.instagram.com/jj_1986_jj",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "最新帖 DgZNuXeoE1G",
       "latestTime": null,
       "updatedAt": "2026-12-01T10:05:58.723Z"
