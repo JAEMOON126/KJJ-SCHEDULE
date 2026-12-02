@@ -232,6 +232,18 @@
     "source": "https://www.jaefans.com/information/news/live/2634"
   },
   {
+    "date": "2026-12-18",
+    "type": "broadcast",
+    "title": "2026 KBS 歌谣大祝祭",
+    "region": "韩国",
+    "note": "KBS Arena · 19:00 KST",
+    "venue": "KBS Arena",
+    "start": "19:00",
+    "tz": "Asia/Seoul",
+    "tzLabel": "KST",
+    "source": "https://www.newsis.com/view/NISX20261117_0003870863"
+  },
+  {
     "date": "2026-12-20",
     "type": "rerun",
     "title": "CS衛星劇場「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 4% –」",
@@ -242,5 +254,116 @@
     "tz": "Asia/Tokyo",
     "tzLabel": "JST",
     "source": "https://www.eigeki.com/program/45385"
+  },
+  {
+    "date": "2027-01-01",
+    "type": "concert",
+    "title": "JX〈CORE〉· 釜山 D1",
+    "region": "韩国",
+    "note": "JX 2027 TOUR ENCORE CONCERT 〈CORE〉 in BUSAN",
+    "venue": "BEXCO",
+    "start": "18:00",
+    "tz": "Asia/Seoul",
+    "tzLabel": "KST",
+    "source": "https://nol.yanolja.com/ticket/products/26016892",
+    "ticket": "https://nol.yanolja.com/ticket/products/26016892"
+  },
+  {
+    "date": "2027-01-02",
+    "type": "concert",
+    "title": "JX〈CORE〉· 釜山 D2",
+    "region": "韩国",
+    "note": "JX 2027 TOUR ENCORE CONCERT 〈CORE〉 in BUSAN",
+    "venue": "BEXCO",
+    "start": "17:00",
+    "tz": "Asia/Seoul",
+    "tzLabel": "KST",
+    "source": "https://nol.yanolja.com/ticket/products/26016892",
+    "ticket": "https://nol.yanolja.com/ticket/products/26016892"
+  },
+  {
+    "date": "2027-01-03",
+    "type": "concert",
+    "title": "JX〈CORE〉· 釜山 D3",
+    "region": "韩国",
+    "note": "JX 2027 TOUR ENCORE CONCERT 〈CORE〉 in BUSAN",
+    "venue": "BEXCO",
+    "start": "17:00",
+    "tz": "Asia/Seoul",
+    "tzLabel": "KST",
+    "source": "https://nol.yanolja.com/ticket/products/26016892",
+    "ticket": "https://nol.yanolja.com/ticket/products/26016892"
+  },
+  {
+    "date": "2027-01-16",
+    "type": "event",
+    "title": "UNFREEZE CLUB MEET & CALL FANSIGN",
+    "region": "",
+    "note": "场馆未公布"
+  },
+  {
+    "date": "2027-01-26",
+    "type": "birthday",
+    "title": "JAEJOONG BIRTHDAY!!",
+    "region": "日本",
+    "note": "金在中生日"
+  },
+  {
+    "date": "2027-01-30",
+    "type": "rerun",
+    "title": "CS衛星劇場「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 10% –」",
+    "region": "日本",
+    "note": "17:00–19:00 JST",
+    "start": "17:00",
+    "end": "19:00",
+    "tz": "Asia/Tokyo",
+    "tzLabel": "JST",
+    "source": "https://www.eigeki.com/program/44990"
+  },
+  {
+    "date": "2027-01-31",
+    "type": "rerun",
+    "title": "CS衛星劇場「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 4% –」",
+    "region": "日本",
+    "note": "18:00–20:15 JST",
+    "start": "18:00",
+    "end": "20:15",
+    "tz": "Asia/Tokyo",
+    "tzLabel": "JST",
+    "source": "https://www.eigeki.com/program/45385"
+  },
+  {
+    "date": "2027-02-02",
+    "type": "release",
+    "title": "2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –",
+    "region": "日本",
+    "note": "Live Blu-ray · 7,700円(税込) · INKD-006",
+    "source": "https://jaefans.com/information/news/release/2660"
+  },
+  {
+    "date": "2027-02-03",
+    "type": "fanmeeting",
+    "title": "JAEJOONG WEDNESDAY PARTY with JAEFANS 2027 · 1部",
+    "region": "东京",
+    "note": "JAEFANS 会员限定，不是公开 J-Party。全席指定 13,500円(税込)。FC1次先行 12/7 12:00–12/20 23:59 JST",
+    "venue": "東京国際フォーラム ホールA",
+    "open": "14:00",
+    "start": "15:00",
+    "tz": "Asia/Tokyo",
+    "tzLabel": "JST",
+    "source": "https://www.jaefans.com/information/news/event/2663"
+  },
+  {
+    "date": "2027-02-03",
+    "type": "fanmeeting",
+    "title": "JAEJOONG WEDNESDAY PARTY with JAEFANS 2027 · 2部",
+    "region": "东京",
+    "note": "JAEFANS 会员限定，不是公开 J-Party。全席指定 13,500円(税込)。FC1次先行 12/7 12:00–12/20 23:59 JST",
+    "venue": "東京国際フォーラム ホールA",
+    "open": "18:00",
+    "start": "19:00",
+    "tz": "Asia/Tokyo",
+    "tzLabel": "JST",
+    "source": "https://www.jaefans.com/information/news/event/2663"
   }
 ]

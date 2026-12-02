@@ -127,6 +127,10 @@
     .ev .c .nn, .ev .c .meta { font-size: 12px; color: var(--muted); margin-top: 2px; line-height: 1.45; }
     .ev .c .src { display: inline-block; margin-top: 3px; color: var(--accent); font-size: 12px; text-decoration: none; }
     .ev .c .src:hover { text-decoration: underline; }
+    .ev .c .ticket { display: inline-block; margin: 6px 8px 0 0; padding: 5px 14px; border-radius: 999px;
+      background: var(--accent); color: #06210f; font-size: 12px; font-weight: 800; letter-spacing: 0.4px;
+      text-decoration: none; }
+    .ev .c .ticket:hover { filter: brightness(1.08); }
     .ev .tag { font-size: 10px; padding: 2px 8px; border-radius: 999px; margin-left: auto; white-space: nowrap;
       background: color-mix(in srgb, var(--evc) 18%, transparent); color: var(--evc);
       align-self: center; display: flex; gap: 5px; align-items: center; font-weight: 600; }
@@ -369,10 +373,14 @@
       const icon = TYPE_ICON[type] || "•";
       const meta = metaLine(e);
       const note = extraNote(e);
-      const source = eventFields(e).source;
+      const fields = eventFields(e);
+      const source = fields.source;
       const metaHtml = meta ? `<div class="meta">${escapeHtml(meta)}</div>` : "";
       const shownNote = cancelled ? note.replace(/已取消/g, "").replace(/[·・\s]+$/g, "").trim() : note;
       const noteHtml = shownNote ? `<div class="nn">${escapeHtml(shownNote)}</div>` : "";
+      const ticketHtml = fields.ticket
+        ? `<a class="ticket" href="${escapeHtml(fields.ticket)}" target="_blank" rel="noopener noreferrer">${escapeHtml(fields.ticketLabel || "购票")}</a>`
+        : "";
       const sourceHtml = source
         ? `<a class="src" href="${escapeHtml(source)}" target="_blank" rel="noopener noreferrer">官方来源</a>`
         : "";
@@ -380,7 +388,7 @@
       return `<div class="ev t-${type}${minor}${cancelled?" cancelled":""}">
         <span class="ic">${icon}</span>
         <span class="d">${escapeHtml(m)}.${escapeHtml(d)}</span>
-        <span class="c"><div class="tt">${escapeHtml(e.title)}</div>${metaHtml}${noteHtml}${sourceHtml}</span>
+        <span class="c"><div class="tt">${escapeHtml(e.title)}</div>${metaHtml}${noteHtml}${ticketHtml}${sourceHtml}</span>
         ${cancelTag}<span class="tag">${regionTag}${TYPE_LABEL[type]||"活动"}</span>
       </div>`;
     }

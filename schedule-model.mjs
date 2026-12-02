@@ -110,6 +110,8 @@ export function eventFields(event) {
     tz,
     tzLabel: first(event, ["tzLabel", "timezoneLabel", "tzName"]) || TZ_LABELS[tz] || "",
     source: safeUrl(first(event, ["source", "sourceUrl", "url", "link"])),
+    ticket: safeUrl(first(event, ["ticket", "ticketUrl"])),
+    ticketLabel: first(event, ["ticketLabel"]),
   };
 }
 
