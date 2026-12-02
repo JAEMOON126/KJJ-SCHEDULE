@@ -44,13 +44,6 @@ window.JJ_SCHEDULE = [
     "note": ""
   },
   {
-    "date": "2026-05-31",
-    "type": "concert",
-    "title": "2026 JAEJOONG ZEPP & HALL LIVE TOUR – 86% –",
-    "region": "日本",
-    "note": ""
-  },
-  {
     "date": "2026-06-07",
     "type": "broadcast",
     "title": "Mnet「魔法のランプ―イケメン旅行記 in France―」",
@@ -371,6 +364,13 @@ window.JJ_SCHEDULE = [
     "title": "JX〈CORE〉· 台北",
     "region": "台湾",
     "note": "JX 2026 TOUR CONCERT〈CORE〉· 场馆待公布"
+  },
+  {
+    "date": "2026-12-03",
+    "type": "broadcast",
+    "title": "フジテレビ『ぽかぽか』",
+    "region": "日本",
+    "note": ""
   },
   {
     "date": "2026-12-04",
