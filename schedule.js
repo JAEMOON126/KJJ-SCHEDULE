@@ -37,20 +37,6 @@ window.JJ_SCHEDULE = [
     "note": "Arena @ EXPO 19:30"
   },
   {
-    "date": "2026-05-23",
-    "type": "concert",
-    "title": "2026 JAEJOONG ZEPP & HALL LIVE TOUR – 10% –",
-    "region": "日本",
-    "note": ""
-  },
-  {
-    "date": "2026-05-24",
-    "type": "broadcast",
-    "title": "Mnet「魔法のランプ―イケメン旅行記 in France―」",
-    "region": "日本",
-    "note": ""
-  },
-  {
     "date": "2026-05-31",
     "type": "broadcast",
     "title": "Mnet「魔法のランプ―イケメン旅行記 in France―」",
@@ -425,6 +411,20 @@ window.JJ_SCHEDULE = [
     "date": "2026-12-06",
     "type": "concert",
     "title": "JX 2026 TOUR CONCERT <CORE>",
+    "region": "日本",
+    "note": ""
+  },
+  {
+    "date": "2027-01-26",
+    "type": "event",
+    "title": "JAEJOONG BIRTHDAY!!",
+    "region": "日本",
+    "note": ""
+  },
+  {
+    "date": "2027-02-03",
+    "type": "event",
+    "title": "『JAEJOONG WEDNESDAY PARTY with JAEFANS 2027』",
     "region": "日本",
     "note": ""
   }

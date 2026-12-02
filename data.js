@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-11-12T10:07:00.369Z",
+  "checkedAt": "2026-12-01T10:06:10.543Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -16,10 +16,10 @@ window.YT_DATA = {
       "name": "梦露 DreamyRoad · 微博",
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
-      "hasNew": false,
-      "latest": "金在中 💚 #金在中# 📸 #梦路饭拍# 261108 JX演唱会（澳门场） DAY 2 JX 2026 TOUR ",
-      "latestTime": "4小时前",
-      "updatedAt": "2026-11-12T04:05:30.586Z"
+      "hasNew": true,
+      "latest": "金在中 💚 261201 #金在中# ins story②更新 @金在中_Official @JJ860126JJ",
+      "latestTime": "33分钟前",
+      "updatedAt": "2026-12-01T10:05:30.994Z"
     },
     {
       "id": "yinfu_weibo",
@@ -36,10 +36,10 @@ window.YT_DATA = {
       "name": "iNKODE · 官方微博",
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
-      "hasNew": false,
-      "latest": "#金在中2026中国首封# 金在中 @名格Mingle: 金在中 Mingle × 金在中专访｜他的答案 梦里有奇境，心",
-      "latestTime": "11-10 17:53",
-      "updatedAt": "2026-11-11T10:05:42.022Z"
+      "hasNew": true,
+      "latest": "🎥[#在中来啦#] 啊，一点都不期待下班 @金在中_Official 金在中 #KIMJAEJOONG# #金在中# ",
+      "latestTime": "1小时前",
+      "updatedAt": "2026-12-01T10:05:41.879Z"
     },
     {
       "id": "jj_chaohua",
@@ -55,11 +55,11 @@ window.YT_DATA = {
       "id": "jj_bili",
       "name": "金在中 本人 · B站",
       "url": "https://space.bilibili.com/693071922",
-      "status": "pending",
-      "note": "打开页面出错：page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"https://space.bilibili.com/693071922/dynamic\", waiting until \"networkidle\"\n",
-      "hasNew": false,
-      "latest": "打开页面出错：page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"https://space.bilibili.com/693071922/dynamic\", waiting until \"networkidle\"\n",
-      "latestTime": null
+      "status": "ok",
+      "hasNew": true,
+      "latest": "00:17 【金在中】啊，一点都不期待下班 #金在中 #KIMJAEJOONG Copyrights 2026 ⓒ iN",
+      "latestTime": "1小时前 · 投稿了视频",
+      "updatedAt": "2026-12-01T10:05:46.986Z"
     },
     {
       "id": "dreamyroad_bili",
@@ -67,19 +67,19 @@ window.YT_DATA = {
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
       "hasNew": true,
-      "latest": "02:44 【金在中】【梦路中字】261104 2026 JX演唱会 CORE 神户场 Day2 TALK 669 0",
-      "latestTime": "23小时前 · 投稿了视频",
-      "updatedAt": "2026-11-12T10:06:44.701Z"
+      "latest": "47:31 【金在中】【梦路中字】[补档] 日综 下9菜的story ：对女性不经意温柔大赛 (231103) 1536",
+      "latestTime": "昨天 10:10 · 投稿了视频",
+      "updatedAt": "2026-12-01T10:05:51.918Z"
     },
     {
       "id": "jj_instagram",
       "name": "金在中 · Instagram",
       "url": "https://www.instagram.com/jj_1986_jj",
       "status": "ok",
-      "hasNew": false,
-      "latest": "最新帖 DfjEDZNoGOw",
+      "hasNew": true,
+      "latest": "最新帖 DgZNuXeoE1G",
       "latestTime": null,
-      "updatedAt": "2026-11-10T10:05:58.512Z"
+      "updatedAt": "2026-12-01T10:05:58.723Z"
     },
     {
       "id": "jj_weverse",
@@ -96,10 +96,10 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": true,
-      "latest": "2026.11.12TOPICS JX 2026 TOUR CONCERT 「CORE」 IN KOBE ★オフショット",
+      "hasNew": false,
+      "latest": "2026.12.01TOPICS HAPPY 9th ANNIVERSARY! JAEFANS設立9周年！☆MESSAG",
       "latestTime": null,
-      "updatedAt": "2026-11-12T10:06:55.875Z"
+      "updatedAt": "2026-12-01T04:05:59.320Z"
     }
   ]
 };
