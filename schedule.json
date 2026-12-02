@@ -193,6 +193,18 @@
     "source": "https://enfinityentertainment.kktix.cc/events/594b658b"
   },
   {
+    "date": "2026-12-03",
+    "type": "broadcast",
+    "title": "フジテレビ『ぽかぽか』JX生出演",
+    "region": "日本",
+    "note": "JX（ジェジュン・ジュンス）生出演",
+    "start": "11:47",
+    "end": "13:50",
+    "tz": "Asia/Tokyo",
+    "tzLabel": "JST",
+    "source": "https://jaefans.com/information/news/media/2666"
+  },
+  {
     "date": "2026-12-04",
     "type": "concert",
     "title": "JX〈CORE〉· 横滨 D1",
