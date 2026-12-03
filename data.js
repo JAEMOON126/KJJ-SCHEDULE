@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-03T04:06:04.511Z",
+  "checkedAt": "2026-12-03T10:06:08.963Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中💚 #金在中# 261203 lets_pokapoka X： ˗ˏˋ12/3 ☀️暖洋洋的星期四☀️ˎˊ˗ \ud83c",
-      "latestTime": "16分钟前",
-      "updatedAt": "2026-12-03T04:05:27.347Z"
+      "latest": "金在中 💚 261203 #金在中# ins story②更新 @金在中_Official @JJ860126JJ",
+      "latestTime": "60分钟前",
+      "updatedAt": "2026-12-03T10:05:32.003Z"
     },
     {
       "id": "yinfu_weibo",
@@ -36,10 +36,10 @@ window.YT_DATA = {
       "name": "iNKODE · 官方微博",
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
-      "hasNew": false,
-      "latest": "🎥[#在中来啦#] KIM JAE JOONG 2027 SEASON'S GREETINGS : UNFREEZE ",
-      "latestTime": "12-2 11:00",
-      "updatedAt": "2026-12-02T04:05:44.842Z"
+      "hasNew": true,
+      "latest": "VAYONN //@VAYONN_inkode:#昆明恐龙嗨跨年音乐节# 2027.01.01 VAYONN 孙佳洋 彭",
+      "latestTime": "4小时前",
+      "updatedAt": "2026-12-03T10:05:42.893Z"
     },
     {
       "id": "jj_chaohua",
@@ -67,9 +67,9 @@ window.YT_DATA = {
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
       "hasNew": true,
-      "latest": "01:42 【金在中】【梦路中字】261202 「你好呀，KOKO」vol.1 (kokomag)｜金在中米酒品牌日本上",
-      "latestTime": "2小时前 · 投稿了视频",
-      "updatedAt": "2026-12-03T04:05:47.305Z"
+      "latest": "02:03:11 【金在中】【梦路自录】261203 暖洋洋（PokaPoka）（中字将尽快更新） 节目简介：韩国明星包",
+      "latestTime": "22分钟前 · 投稿了视频",
+      "updatedAt": "2026-12-03T10:05:52.541Z"
     },
     {
       "id": "jj_instagram",
