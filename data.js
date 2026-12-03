@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-02T10:06:12.012Z",
+  "checkedAt": "2026-12-03T04:06:04.511Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 💚 #金在中# 261202 HAVE FUN TOGETHER X： JX 2026 TOUR CONCER",
-      "latestTime": "12分钟前",
-      "updatedAt": "2026-12-02T10:05:30.400Z"
+      "latest": "金在中💚 #金在中# 261203 lets_pokapoka X： ˗ˏˋ12/3 ☀️暖洋洋的星期四☀️ˎˊ˗ \ud83c",
+      "latestTime": "16分钟前",
+      "updatedAt": "2026-12-03T04:05:27.347Z"
     },
     {
       "id": "yinfu_weibo",
@@ -38,7 +38,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "🎥[#在中来啦#] KIM JAE JOONG 2027 SEASON'S GREETINGS : UNFREEZE ",
-      "latestTime": "7小时前",
+      "latestTime": "12-2 11:00",
       "updatedAt": "2026-12-02T04:05:44.842Z"
     },
     {
@@ -58,7 +58,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "00:44 【金在中】KIM JAE JOONG 2027 SEASON'S GREETINGS: UNFREEZE C",
-      "latestTime": "7小时前 · 投稿了视频",
+      "latestTime": "昨天 11:00 · 投稿了视频",
       "updatedAt": "2026-12-02T04:05:50.565Z"
     },
     {
@@ -67,9 +67,9 @@ window.YT_DATA = {
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
       "hasNew": true,
-      "latest": "47:31 【金在中】【梦路中字】[补档] 日综 下9菜的story ：对女性不经意温柔大赛 (231103) 1886",
-      "latestTime": "2天前 · 投稿了视频",
-      "updatedAt": "2026-12-02T10:05:50.708Z"
+      "latest": "01:42 【金在中】【梦路中字】261202 「你好呀，KOKO」vol.1 (kokomag)｜金在中米酒品牌日本上",
+      "latestTime": "2小时前 · 投稿了视频",
+      "updatedAt": "2026-12-03T04:05:47.305Z"
     },
     {
       "id": "jj_instagram",
@@ -96,7 +96,7 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "2026.12.02MEDIA テレビ出演情報⇒フジテレビ『ぽかぽか』にJXが生出演！",
       "latestTime": null,
       "updatedAt": "2026-12-02T10:06:07.454Z"
