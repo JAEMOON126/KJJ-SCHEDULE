@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-04T04:06:07.067Z",
+  "checkedAt": "2026-12-04T10:06:12.323Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 💚#金在中# 261203【梦路中字】 【你好呀，KOKO】💬💕 vol.2 【究极二选一】 (kokom",
+      "latest": "金在中💚 #金在中# 261204 JX 2026 TOUR CONCERT <CORE> in Yokohama D",
       "latestTime": "2小时前",
-      "updatedAt": "2026-12-04T04:05:31.259Z"
+      "updatedAt": "2026-12-04T10:05:32.011Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "🎥[#在中来啦#] KIM JAE JOONG 2027 SEASON'S GREETINGS : UNFREEZE ",
-      "latestTime": "12-2 11:00",
-      "updatedAt": "2026-12-04T04:05:42.163Z"
+      "latest": "VAYONN //@VAYONN_inkode:#昆明恐龙嗨跨年音乐节# 2027.01.01 VAYONN 孙佳洋 彭",
+      "latestTime": "12-3 13:47",
+      "updatedAt": "2026-12-04T10:05:42.995Z"
     },
     {
       "id": "jj_chaohua",
@@ -56,9 +56,9 @@ window.YT_DATA = {
       "name": "金在中 本人 · B站",
       "url": "https://space.bilibili.com/693071922",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "00:11 【金在中】Upside Down #金在中 #KIMJAEJOONG Copyrights 2026 ⓒ i",
-      "latestTime": "17小时前 · 投稿了视频",
+      "latestTime": "23小时前 · 投稿了视频",
       "updatedAt": "2026-12-04T04:05:47.286Z"
     },
     {
@@ -68,7 +68,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "02:03:11 【金在中】【梦路自录】261203 暖洋洋（PokaPoka）（中字将尽快更新） 节目简介：韩国明星包",
-      "latestTime": "18小时前 · 投稿了视频",
+      "latestTime": "昨天 17:42 · 投稿了视频",
       "updatedAt": "2026-12-03T10:05:52.541Z"
     },
     {
