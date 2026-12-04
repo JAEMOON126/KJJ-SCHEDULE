@@ -115,6 +115,22 @@ export function eventFields(event) {
   };
 }
 
+// 标题末尾的长括号是说明，不是名字。短标题给卡片，括号里的话留给「详情」。
+export function conciseTitle(title) {
+  const text = String(title ?? "").trim();
+  const match = text.match(/^(.*?)（([^）]{16,})）\s*$/);
+  if (!match || !match[1].trim()) return { title: text, aside: "" };
+  return { title: match[1].trim(), aside: `（${match[2]}）` };
+}
+
+// 一两句的备注直接显示。多句或很长的说明默认收起。
+export function isLongDetail(text) {
+  const value = String(text ?? "").trim();
+  if (!value) return false;
+  if (value.length >= 48) return true;
+  return (value.match(/。/g) || []).length >= 2;
+}
+
 export function metaLine(event) {
   const fields = eventFields(event);
   const parts = [];

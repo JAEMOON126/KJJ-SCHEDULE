@@ -131,6 +131,14 @@
       background: var(--accent); color: #06210f; font-size: 12px; font-weight: 800; letter-spacing: 0.4px;
       text-decoration: none; }
     .ev .c .ticket:hover { filter: brightness(1.08); }
+    .ev-fold { margin-top: 4px; }
+    .ev-fold summary { cursor: pointer; list-style: none; display: inline-block; color: var(--accent);
+      font-size: 12px; font-weight: 600; padding: 2px 0; }
+    .ev-fold summary::-webkit-details-marker { display: none; }
+    .ev-fold summary .open-label { display: none; }
+    .ev-fold[open] summary .closed-label { display: none; }
+    .ev-fold[open] summary .open-label { display: inline; }
+    .ev-fold .nn { white-space: pre-wrap; }
     .ev .tag { font-size: 10px; padding: 2px 8px; border-radius: 999px; margin-left: auto; white-space: nowrap;
       background: color-mix(in srgb, var(--evc) 18%, transparent); color: var(--evc);
       align-self: center; display: flex; gap: 5px; align-items: center; font-weight: 600; }
@@ -269,7 +277,7 @@
   <script src="data.js"></script>
   <script src="schedule.js"></script>
   <script type="module">
-    import { mergeSchedules, classifyEvent, escapeHtml, metaLine, extraNote, eventFields, formatInZone, dateKeyInZone } from "./schedule-model.mjs";
+    import { mergeSchedules, classifyEvent, escapeHtml, metaLine, extraNote, eventFields, formatInZone, dateKeyInZone, conciseTitle, isLongDetail } from "./schedule-model.mjs";
 
     function fmt(iso){
       if(!iso || !/^\d{4}-\d{2}-\d{2}/.test(String(iso))) return iso ? String(iso) : "";
@@ -375,9 +383,15 @@
       const note = extraNote(e);
       const fields = eventFields(e);
       const source = fields.source;
+      const named = conciseTitle(e.title);
       const metaHtml = meta ? `<div class="meta">${escapeHtml(meta)}</div>` : "";
       const shownNote = cancelled ? note.replace(/已取消/g, "").replace(/[·・\s]+$/g, "").trim() : note;
-      const noteHtml = shownNote ? `<div class="nn">${escapeHtml(shownNote)}</div>` : "";
+      const longNote = isLongDetail(shownNote);
+      const folded = [named.aside, longNote ? shownNote : ""].filter(Boolean).join("\n");
+      const inlineNote = !longNote && shownNote ? `<div class="nn">${escapeHtml(shownNote)}</div>` : "";
+      const foldHtml = folded
+        ? `<details class="ev-fold"><summary><span class="closed-label">详情</span><span class="open-label">收起</span></summary><div class="nn">${escapeHtml(folded)}</div></details>`
+        : "";
       const ticketHtml = fields.ticket
         ? `<a class="ticket" href="${escapeHtml(fields.ticket)}" target="_blank" rel="noopener noreferrer">${escapeHtml(fields.ticketLabel || "购票")}</a>`
         : "";
@@ -388,7 +402,7 @@
       return `<div class="ev t-${type}${minor}${cancelled?" cancelled":""}">
         <span class="ic">${icon}</span>
         <span class="d">${escapeHtml(m)}.${escapeHtml(d)}</span>
-        <span class="c"><div class="tt">${escapeHtml(e.title)}</div>${metaHtml}${noteHtml}${ticketHtml}${sourceHtml}</span>
+        <span class="c"><div class="tt">${escapeHtml(named.title)}</div>${metaHtml}${inlineNote}${foldHtml}${ticketHtml}${sourceHtml}</span>
         ${cancelTag}<span class="tag">${regionTag}${TYPE_LABEL[type]||"活动"}</span>
       </div>`;
     }
@@ -471,7 +485,7 @@
         let h = `<div class="sum-group t-${g.type}">
           <a href="#" class="sum-row t-${g.type}${cancelled?" cancelled":""}" ${single?`data-date="${escapeHtml(g.items[0].date)}"`:`data-g="${escapeHtml(groupId)}"`}>
             <span class="si">${icon}</span>
-            <span class="st">${escapeHtml(seriesName(g))}</span>
+            <span class="st">${escapeHtml(conciseTitle(seriesName(g)).title)}</span>
             ${cancelled?`<span class="sr">已取消</span>`:""}
             ${regions?`<span class="sr">${escapeHtml(regions)}</span>`:''}
             <span class="cnt">${n>1?`${n} ${escapeHtml(unit)}`:escapeHtml(range)}</span>
@@ -482,7 +496,7 @@
             const [,m,d]=e.date.split("-"); const on=(e.date===showKey)?" on":"";
             const city=(e.title.match(/[·・]\s*([^·・]+)$/)||[])[1]||"";
             const subMeta = metaLine(e);
-            const subText = city || e.title;
+            const subText = city || conciseTitle(e.title).title;
             return `<a href="#" class="sub-row${on}" data-date="${escapeHtml(e.date)}"><span class="sd">${escapeHtml(m)}.${escapeHtml(d)}</span><span class="st">${escapeHtml(subMeta ? `${subText} · ${subMeta}` : subText)}</span></a>`;
           }).join("") + `</div>`;
         }
