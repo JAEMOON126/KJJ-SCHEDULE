@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-05T04:06:28.099Z",
+  "checkedAt": "2026-12-05T10:06:26.116Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 @ENCOOORE_official: 金在中VR倒计时D-5｜观看指南请查收🗺️ 金在中 属于金在中和Bab",
-      "latestTime": "1小时前",
-      "updatedAt": "2026-12-05T04:05:31.658Z"
+      "latest": "金在中💚 #金在中# 261205 JX 2026 TOUR CONCERT <CORE> in Yokohama D",
+      "latestTime": "16分钟前",
+      "updatedAt": "2026-12-05T10:05:31.188Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "🎥[#在中来啦#] Upside Down 🍦 KIM JAE JOONG 2027 SEASON'S GREETI",
-      "latestTime": "12-3 19:00",
-      "updatedAt": "2026-12-05T04:06:01.673Z"
+      "latest": "转发微博 @ENCOOORE_official: 金在中VR倒计时D-5｜观看指南请查收🗺️ 金在中 属于金在中和Ba",
+      "latestTime": "6小时前",
+      "updatedAt": "2026-12-05T10:06:00.742Z"
     },
     {
       "id": "jj_chaohua",
@@ -66,10 +66,10 @@ window.YT_DATA = {
       "name": "梦露 DreamyRoad · B站",
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
-      "hasNew": false,
-      "latest": "02:03:11 【金在中】【梦路自录】261203 暖洋洋（PokaPoka）（中字将尽快更新） 节目简介：韩国明星包",
-      "latestTime": "2天前 · 投稿了视频",
-      "updatedAt": "2026-12-03T10:05:52.541Z"
+      "hasNew": true,
+      "latest": "20:12 【金在中】【梦路中字】[补档] 261205 音乐人金在中的 K-POP 音乐艺术课程 Chapter.04",
+      "latestTime": "4小时前 · 投稿了视频",
+      "updatedAt": "2026-12-05T10:06:10.123Z"
     },
     {
       "id": "jj_instagram",
