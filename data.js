@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-06T04:06:24.689Z",
+  "checkedAt": "2026-12-06T10:06:26.049Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 @ENCOOORE_official: 金在中VR倒计时D-4｜周边产品同步上线🛒 金在中 距离与Babies",
-      "latestTime": "2小时前",
-      "updatedAt": "2026-12-06T04:05:28.457Z"
+      "latest": "金在中💚 #金在中# 261206 JX 2026 TOUR CONCERT <CORE> in Yokohama D",
+      "latestTime": "3小时前",
+      "updatedAt": "2026-12-06T10:05:31.666Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "转发微博 @ENCOOORE_official: 金在中VR倒计时D-4｜周边产品同步上线🛒 金在中 距离与Babie",
-      "latestTime": "3分钟前",
-      "updatedAt": "2026-12-06T04:05:58.516Z"
+      "latest": "📢[#公告#][#Notice#] KIM JAE JOONG 2027 SEASON'S GREETINGS : U",
+      "latestTime": "5小时前",
+      "updatedAt": "2026-12-06T10:06:01.683Z"
     },
     {
       "id": "jj_chaohua",
@@ -68,7 +68,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "20:12 【金在中】【梦路中字】[补档] 261205 音乐人金在中的 K-POP 音乐艺术课程 Chapter.04",
-      "latestTime": "22小时前 · 投稿了视频",
+      "latestTime": "昨天 13:12 · 投稿了视频",
       "updatedAt": "2026-12-05T10:06:10.123Z"
     },
     {
@@ -96,7 +96,7 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "2026.12.06LIVE JX 2026 TOUR CONCERT 「CORE」オンライングッズ販売のご案内",
       "latestTime": null,
       "updatedAt": "2026-12-06T04:06:20.128Z"
