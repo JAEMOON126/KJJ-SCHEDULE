@@ -115,6 +115,23 @@ export function eventFields(event) {
   };
 }
 
+// 详情里的补充链接。和卡片上的 source 相同的地址不再重复。
+export function extraSources(event) {
+  const primary = safeUrl(first(event, ["source", "sourceUrl", "url", "link"]));
+  const raw = event.sources || event.moreSources;
+  if (!Array.isArray(raw)) return [];
+  const seen = new Set(primary ? [primary] : []);
+  const out = [];
+  for (const item of raw) {
+    const url = safeUrl(typeof item === "string" ? item : item?.url || item?.href || "");
+    const label = (typeof item === "object" && item ? String(item.label || "").trim() : "") || "官方来源";
+    if (!url || seen.has(url)) continue;
+    seen.add(url);
+    out.push({ url, label });
+  }
+  return out;
+}
+
 // 标题末尾的长括号是说明，不是名字。短标题给卡片，括号里的话留给「详情」。
 export function conciseTitle(title) {
   const text = String(title ?? "").trim();
