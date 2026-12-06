@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-05T10:06:26.116Z",
+  "checkedAt": "2026-12-06T04:06:24.689Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中💚 #金在中# 261205 JX 2026 TOUR CONCERT <CORE> in Yokohama D",
-      "latestTime": "16分钟前",
-      "updatedAt": "2026-12-05T10:05:31.188Z"
+      "latest": "金在中 @ENCOOORE_official: 金在中VR倒计时D-4｜周边产品同步上线🛒 金在中 距离与Babies",
+      "latestTime": "2小时前",
+      "updatedAt": "2026-12-06T04:05:28.457Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "转发微博 @ENCOOORE_official: 金在中VR倒计时D-5｜观看指南请查收🗺️ 金在中 属于金在中和Ba",
-      "latestTime": "6小时前",
-      "updatedAt": "2026-12-05T10:06:00.742Z"
+      "latest": "转发微博 @ENCOOORE_official: 金在中VR倒计时D-4｜周边产品同步上线🛒 金在中 距离与Babie",
+      "latestTime": "3分钟前",
+      "updatedAt": "2026-12-06T04:05:58.516Z"
     },
     {
       "id": "jj_chaohua",
@@ -58,7 +58,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "00:11 【金在中】Upside Down #金在中 #KIMJAEJOONG Copyrights 2026 ⓒ i",
-      "latestTime": "2天前 · 投稿了视频",
+      "latestTime": "3天前 · 投稿了视频",
       "updatedAt": "2026-12-04T04:05:47.286Z"
     },
     {
@@ -66,9 +66,9 @@ window.YT_DATA = {
       "name": "梦露 DreamyRoad · B站",
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "20:12 【金在中】【梦路中字】[补档] 261205 音乐人金在中的 K-POP 音乐艺术课程 Chapter.04",
-      "latestTime": "4小时前 · 投稿了视频",
+      "latestTime": "22小时前 · 投稿了视频",
       "updatedAt": "2026-12-05T10:06:10.123Z"
     },
     {
@@ -96,10 +96,10 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": false,
-      "latest": "2026.12.02MEDIA テレビ出演情報⇒フジテレビ『ぽかぽか』にJXが生出演！",
+      "hasNew": true,
+      "latest": "2026.12.06LIVE JX 2026 TOUR CONCERT 「CORE」オンライングッズ販売のご案内",
       "latestTime": null,
-      "updatedAt": "2026-12-02T10:06:07.454Z"
+      "updatedAt": "2026-12-06T04:06:20.128Z"
     }
   ]
 };
