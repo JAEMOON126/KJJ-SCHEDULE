@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-07T04:06:35.011Z",
+  "checkedAt": "2026-12-07T10:06:59.398Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中💚261206 金俊秀留言：没问题#金在中# ins留言：帅!!! 查看图片 //@金在中_DreamyRoad",
-      "latestTime": "15分钟前",
-      "updatedAt": "2026-12-07T04:05:30.941Z"
+      "latest": "金在中 💚 261207 #金在中# ins story②更新 @金在中_Official @JJ860126JJ",
+      "latestTime": "刚刚",
+      "updatedAt": "2026-12-07T10:05:29.232Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "转发微博 @ENCOOORE_official: 金在中VR倒计时D-4｜周边产品同步上线🛒 金在中 距离与Babie",
-      "latestTime": "12-6 12:03",
-      "updatedAt": "2026-12-07T04:06:01.094Z"
+      "latest": "📢[#公告#][#Notice#] KIM JAE JOONG 2027 SEASON'S GREETINGS : U",
+      "latestTime": "12-6 13:00",
+      "updatedAt": "2026-12-07T10:05:59.363Z"
     },
     {
       "id": "jj_chaohua",
@@ -55,11 +55,11 @@ window.YT_DATA = {
       "id": "jj_bili",
       "name": "金在中 本人 · B站",
       "url": "https://space.bilibili.com/693071922",
-      "status": "ok",
+      "status": "pending",
+      "note": "打开页面出错：page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"https://space.bilibili.com/693071922/dynamic\", waiting until \"networkidle\"\n",
       "hasNew": false,
-      "latest": "00:11 【金在中】Upside Down #金在中 #KIMJAEJOONG Copyrights 2026 ⓒ i",
-      "latestTime": "12月3日 · 投稿了视频",
-      "updatedAt": "2026-12-04T04:05:47.286Z"
+      "latest": "打开页面出错：page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"https://space.bilibili.com/693071922/dynamic\", waiting until \"networkidle\"\n",
+      "latestTime": null
     },
     {
       "id": "dreamyroad_bili",
@@ -77,9 +77,9 @@ window.YT_DATA = {
       "url": "https://www.instagram.com/jj_1986_jj",
       "status": "ok",
       "hasNew": true,
-      "latest": "最新帖 Dgm94ZkS8mo",
+      "latest": "最新帖 DgovBFHIE5P",
       "latestTime": null,
-      "updatedAt": "2026-12-07T04:06:25.817Z"
+      "updatedAt": "2026-12-07T10:06:50.130Z"
     },
     {
       "id": "jj_weverse",
@@ -96,7 +96,7 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "2026.12.07EVENT 『JAEJOONG WEDNESDAY PARTY with JAEFANS 2027』",
       "latestTime": null,
       "updatedAt": "2026-12-07T04:06:30.438Z"
