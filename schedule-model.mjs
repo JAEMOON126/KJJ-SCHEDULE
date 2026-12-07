@@ -154,6 +154,8 @@ export function metaLine(event) {
   if (fields.start) {
     const range = fields.end ? `${fields.start}–${fields.end}` : fields.start;
     parts.push(fields.tzLabel ? `${range} ${fields.tzLabel}` : range);
+  } else if (fields.end) {
+    parts.push(fields.tzLabel ? `截止 ${fields.end} ${fields.tzLabel}` : `截止 ${fields.end}`);
   }
   if (fields.open) parts.push(`开场 ${fields.open}`);
   if (fields.venue) parts.push(fields.venue);
