@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-06T10:06:26.049Z",
+  "checkedAt": "2026-12-07T04:06:35.011Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中💚 #金在中# 261206 JX 2026 TOUR CONCERT <CORE> in Yokohama D",
-      "latestTime": "3小时前",
-      "updatedAt": "2026-12-06T10:05:31.666Z"
+      "latest": "金在中💚261206 金俊秀留言：没问题#金在中# ins留言：帅!!! 查看图片 //@金在中_DreamyRoad",
+      "latestTime": "15分钟前",
+      "updatedAt": "2026-12-07T04:05:30.941Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "📢[#公告#][#Notice#] KIM JAE JOONG 2027 SEASON'S GREETINGS : U",
-      "latestTime": "5小时前",
-      "updatedAt": "2026-12-06T10:06:01.683Z"
+      "latest": "转发微博 @ENCOOORE_official: 金在中VR倒计时D-4｜周边产品同步上线🛒 金在中 距离与Babie",
+      "latestTime": "12-6 12:03",
+      "updatedAt": "2026-12-07T04:06:01.094Z"
     },
     {
       "id": "jj_chaohua",
@@ -58,7 +58,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "00:11 【金在中】Upside Down #金在中 #KIMJAEJOONG Copyrights 2026 ⓒ i",
-      "latestTime": "3天前 · 投稿了视频",
+      "latestTime": "12月3日 · 投稿了视频",
       "updatedAt": "2026-12-04T04:05:47.286Z"
     },
     {
@@ -68,7 +68,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "20:12 【金在中】【梦路中字】[补档] 261205 音乐人金在中的 K-POP 音乐艺术课程 Chapter.04",
-      "latestTime": "昨天 13:12 · 投稿了视频",
+      "latestTime": "2天前 · 投稿了视频",
       "updatedAt": "2026-12-05T10:06:10.123Z"
     },
     {
@@ -76,10 +76,10 @@ window.YT_DATA = {
       "name": "金在中 · Instagram",
       "url": "https://www.instagram.com/jj_1986_jj",
       "status": "ok",
-      "hasNew": false,
-      "latest": "最新帖 DgZNuXeoE1G",
+      "hasNew": true,
+      "latest": "最新帖 Dgm94ZkS8mo",
       "latestTime": null,
-      "updatedAt": "2026-12-01T10:05:58.723Z"
+      "updatedAt": "2026-12-07T04:06:25.817Z"
     },
     {
       "id": "jj_weverse",
@@ -96,10 +96,10 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": false,
-      "latest": "2026.12.06LIVE JX 2026 TOUR CONCERT 「CORE」オンライングッズ販売のご案内",
+      "hasNew": true,
+      "latest": "2026.12.07EVENT 『JAEJOONG WEDNESDAY PARTY with JAEFANS 2027』",
       "latestTime": null,
-      "updatedAt": "2026-12-06T04:06:20.128Z"
+      "updatedAt": "2026-12-07T04:06:30.438Z"
     }
   ]
 };
