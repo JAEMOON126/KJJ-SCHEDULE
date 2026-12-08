@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-07T10:06:59.398Z",
+  "checkedAt": "2026-12-08T04:06:07.089Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 💚 261207 #金在中# ins story②更新 @金在中_Official @JJ860126JJ",
-      "latestTime": "刚刚",
-      "updatedAt": "2026-12-07T10:05:29.232Z"
+      "latest": "金在中 @iNKODEofficial: LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL ",
+      "latestTime": "25分钟前",
+      "updatedAt": "2026-12-08T04:05:31.159Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "📢[#公告#][#Notice#] KIM JAE JOONG 2027 SEASON'S GREETINGS : U",
-      "latestTime": "12-6 13:00",
-      "updatedAt": "2026-12-07T10:05:59.363Z"
+      "latest": "LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –」TE",
+      "latestTime": "1小时前",
+      "updatedAt": "2026-12-08T04:05:42.060Z"
     },
     {
       "id": "jj_chaohua",
@@ -55,28 +55,28 @@ window.YT_DATA = {
       "id": "jj_bili",
       "name": "金在中 本人 · B站",
       "url": "https://space.bilibili.com/693071922",
-      "status": "pending",
-      "note": "打开页面出错：page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"https://space.bilibili.com/693071922/dynamic\", waiting until \"networkidle\"\n",
-      "hasNew": false,
-      "latest": "打开页面出错：page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"https://space.bilibili.com/693071922/dynamic\", waiting until \"networkidle\"\n",
-      "latestTime": null
+      "status": "ok",
+      "hasNew": true,
+      "latest": "00:34 【金在中】LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR ",
+      "latestTime": "1小时前 · 投稿了视频",
+      "updatedAt": "2026-12-08T04:05:46.987Z"
     },
     {
       "id": "dreamyroad_bili",
       "name": "梦露 DreamyRoad · B站",
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
-      "hasNew": false,
-      "latest": "20:12 【金在中】【梦路中字】[补档] 261205 音乐人金在中的 K-POP 音乐艺术课程 Chapter.04",
-      "latestTime": "2天前 · 投稿了视频",
-      "updatedAt": "2026-12-05T10:06:10.123Z"
+      "hasNew": true,
+      "latest": "10:13 【金在中】【梦路中字】[4K] 261206 2026 JX演唱会 CORE 横滨场 Day3 最后TALK",
+      "latestTime": "23分钟前 · 投稿了视频",
+      "updatedAt": "2026-12-08T04:05:51.489Z"
     },
     {
       "id": "jj_instagram",
       "name": "金在中 · Instagram",
       "url": "https://www.instagram.com/jj_1986_jj",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "最新帖 DgovBFHIE5P",
       "latestTime": null,
       "updatedAt": "2026-12-07T10:06:50.130Z"
