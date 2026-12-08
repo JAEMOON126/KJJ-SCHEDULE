@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-08T04:06:07.089Z",
+  "checkedAt": "2026-12-08T10:06:08.470Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 @iNKODEofficial: LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL ",
-      "latestTime": "25分钟前",
-      "updatedAt": "2026-12-08T04:05:31.159Z"
+      "latest": "金在中💚 #金在中# 261208 在team.jalapenos ins 留言： 😂😂😂You guys ar",
+      "latestTime": "32分钟前",
+      "updatedAt": "2026-12-08T10:05:31.221Z"
     },
     {
       "id": "yinfu_weibo",
@@ -36,9 +36,9 @@ window.YT_DATA = {
       "name": "iNKODE · 官方微博",
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –」TE",
-      "latestTime": "1小时前",
+      "latestTime": "7小时前",
       "updatedAt": "2026-12-08T04:05:42.060Z"
     },
     {
@@ -56,9 +56,9 @@ window.YT_DATA = {
       "name": "金在中 本人 · B站",
       "url": "https://space.bilibili.com/693071922",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "00:34 【金在中】LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR ",
-      "latestTime": "1小时前 · 投稿了视频",
+      "latestTime": "7小时前 · 投稿了视频",
       "updatedAt": "2026-12-08T04:05:46.987Z"
     },
     {
@@ -68,8 +68,8 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": true,
       "latest": "10:13 【金在中】【梦路中字】[4K] 261206 2026 JX演唱会 CORE 横滨场 Day3 最后TALK",
-      "latestTime": "23分钟前 · 投稿了视频",
-      "updatedAt": "2026-12-08T04:05:51.489Z"
+      "latestTime": "6小时前 · 投稿了视频",
+      "updatedAt": "2026-12-08T10:05:50.911Z"
     },
     {
       "id": "jj_instagram",
