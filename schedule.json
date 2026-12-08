@@ -666,6 +666,23 @@
     "ticket": "https://nol.yanolja.com/ticket/products/26016892"
   },
   {
+    "date": "2027-01-09",
+    "type": "fanmeeting",
+    "title": "AVIè × 金在中 粉丝签名会・1:1 自拍",
+    "region": "东京",
+    "venue": "东京・表参道 RAND",
+    "tz": "Asia/Tokyo",
+    "tzLabel": "JST",
+    "note": "申请窗口：北京时间 2026-12-07 17:00 至 2026-12-13 22:59（日本时间 12/7 18:00 至 12/13 23:59）。数量有限，可能提前截止。具体到场时间将单独通知中选者。",
+    "source": "https://x.com/inkodeofficial/status/2129775349928227263",
+    "sources": [
+      {
+        "url": "https://x.com/bigc_kr/status/2129772904175014038",
+        "label": "BIGC 原帖"
+      }
+    ]
+  },
+  {
     "date": "2027-01-16",
     "type": "event",
     "title": "UNFREEZE CLUB MEET & CALL FANSIGN",
@@ -716,25 +733,45 @@
     "type": "fanmeeting",
     "title": "JAEJOONG WEDNESDAY PARTY with JAEFANS 2027 · 1部",
     "region": "东京",
-    "note": "JAEFANS 会员限定，不是公开 J-Party。全席指定 13,500円(税込)。FC1次先行 12/7 12:00–12/20 23:59 JST",
+    "note": "JAEFANS 会员限定，不是公开 J-Party。全席指定 13,500円(税込)。FC1次先行 12/7 12:00–12/20 23:59 JST。北京时间 2026-12-07 11:00 至 2026-12-20 22:59（JST 12:00–23:59）。限 JAEFANS 正会员。非先到先得，窗口结束后抽选。无一般发售。当落确认・付款：北京时间 2026-12-24 14:00 至 2026-12-27 22:59（JST 15:00–23:59）。",
     "venue": "東京国際フォーラム ホールA",
     "open": "14:00",
     "start": "15:00",
     "tz": "Asia/Tokyo",
     "tzLabel": "JST",
-    "source": "https://www.jaefans.com/information/news/event/2663"
+    "source": "https://www.jaefans.com/information/news/event/2663",
+    "sources": [
+      {
+        "url": "https://x.com/iNKODE_JP/status/2129772913163145707",
+        "label": "iNKODE JP"
+      },
+      {
+        "url": "https://jaefans.com/information/news/event/2670",
+        "label": "JAEFANS 公告"
+      }
+    ]
   },
   {
     "date": "2027-02-03",
     "type": "fanmeeting",
     "title": "JAEJOONG WEDNESDAY PARTY with JAEFANS 2027 · 2部",
     "region": "东京",
-    "note": "JAEFANS 会员限定，不是公开 J-Party。全席指定 13,500円(税込)。FC1次先行 12/7 12:00–12/20 23:59 JST",
+    "note": "JAEFANS 会员限定，不是公开 J-Party。全席指定 13,500円(税込)。FC1次先行 12/7 12:00–12/20 23:59 JST。北京时间 2026-12-07 11:00 至 2026-12-20 22:59（JST 12:00–23:59）。限 JAEFANS 正会员。非先到先得，窗口结束后抽选。无一般发售。当落确认・付款：北京时间 2026-12-24 14:00 至 2026-12-27 22:59（JST 15:00–23:59）。",
     "venue": "東京国際フォーラム ホールA",
     "open": "18:00",
     "start": "19:00",
     "tz": "Asia/Tokyo",
     "tzLabel": "JST",
-    "source": "https://www.jaefans.com/information/news/event/2663"
+    "source": "https://www.jaefans.com/information/news/event/2663",
+    "sources": [
+      {
+        "url": "https://x.com/iNKODE_JP/status/2129772913163145707",
+        "label": "iNKODE JP"
+      },
+      {
+        "url": "https://jaefans.com/information/news/event/2670",
+        "label": "JAEFANS 公告"
+      }
+    ]
   }
 ]
