@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-09T04:06:05.065Z",
+  "checkedAt": "2026-12-09T10:06:08.126Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 💚 #金在中# 📸 #梦路饭拍# 261204 JX演唱会（横滨场） DAY 1 JX 2026 TOUR ",
-      "latestTime": "14分钟前",
-      "updatedAt": "2026-12-09T04:05:27.684Z"
+      "latest": "金在中 💚 261209 #金在中# Weverse ： 金在中｜KBS 2026 歌谣大祝祭 Global Fest",
+      "latestTime": "37分钟前",
+      "updatedAt": "2026-12-09T10:05:30.814Z"
     },
     {
       "id": "yinfu_weibo",
@@ -36,10 +36,10 @@ window.YT_DATA = {
       "name": "iNKODE · 官方微博",
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
-      "hasNew": false,
-      "latest": "LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –」TE",
-      "latestTime": "12-8 11:00",
-      "updatedAt": "2026-12-08T04:05:42.060Z"
+      "hasNew": true,
+      "latest": "📢[#公告#][#Notice#] 金在中(KIM JAE JOONG) 261218(周五) <KBS 2026 歌",
+      "latestTime": "1小时前",
+      "updatedAt": "2026-12-09T10:05:41.694Z"
     },
     {
       "id": "jj_chaohua",
@@ -68,18 +68,18 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": true,
       "latest": "04:46 【金在中】【梦路饭拍】[4K] 261204 彩排 「不要忘记（忘れないで）」直拍 JX CORE 演唱会（",
-      "latestTime": "1小时前 · 投稿了视频",
-      "updatedAt": "2026-12-09T04:05:47.651Z"
+      "latestTime": "7小时前 · 投稿了视频",
+      "updatedAt": "2026-12-09T10:05:50.353Z"
     },
     {
       "id": "jj_instagram",
       "name": "金在中 · Instagram",
       "url": "https://www.instagram.com/jj_1986_jj",
       "status": "ok",
-      "hasNew": false,
-      "latest": "最新帖 DgovBFHIE5P",
+      "hasNew": true,
+      "latest": "最新帖 DguGX_NFqeR",
       "latestTime": null,
-      "updatedAt": "2026-12-07T10:06:50.130Z"
+      "updatedAt": "2026-12-09T10:05:57.061Z"
     },
     {
       "id": "jj_weverse",
@@ -97,9 +97,9 @@ window.YT_DATA = {
       "url": "https://jaefans.com/",
       "status": "ok",
       "hasNew": true,
-      "latest": "2026.12.09GOODS JAEFANS 9th ANNIVERSARY GOODS 発売決定！",
+      "latest": "2026.12.09TOPICS 『JAEJOONG TUESDAY PARTY with JAEFANS 2026』映",
       "latestTime": null,
-      "updatedAt": "2026-12-09T04:06:00.035Z"
+      "updatedAt": "2026-12-09T10:06:03.149Z"
     }
   ]
 };
