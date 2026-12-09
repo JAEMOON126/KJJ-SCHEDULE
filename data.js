@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-08T10:06:08.470Z",
+  "checkedAt": "2026-12-09T04:06:05.065Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中💚 #金在中# 261208 在team.jalapenos ins 留言： 😂😂😂You guys ar",
-      "latestTime": "32分钟前",
-      "updatedAt": "2026-12-08T10:05:31.221Z"
+      "latest": "金在中 💚 #金在中# 📸 #梦路饭拍# 261204 JX演唱会（横滨场） DAY 1 JX 2026 TOUR ",
+      "latestTime": "14分钟前",
+      "updatedAt": "2026-12-09T04:05:27.684Z"
     },
     {
       "id": "yinfu_weibo",
@@ -38,7 +38,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –」TE",
-      "latestTime": "7小时前",
+      "latestTime": "12-8 11:00",
       "updatedAt": "2026-12-08T04:05:42.060Z"
     },
     {
@@ -58,7 +58,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "00:34 【金在中】LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR ",
-      "latestTime": "7小时前 · 投稿了视频",
+      "latestTime": "昨天 11:01 · 投稿了视频",
       "updatedAt": "2026-12-08T04:05:46.987Z"
     },
     {
@@ -67,9 +67,9 @@ window.YT_DATA = {
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
       "hasNew": true,
-      "latest": "10:13 【金在中】【梦路中字】[4K] 261206 2026 JX演唱会 CORE 横滨场 Day3 最后TALK",
-      "latestTime": "6小时前 · 投稿了视频",
-      "updatedAt": "2026-12-08T10:05:50.911Z"
+      "latest": "04:46 【金在中】【梦路饭拍】[4K] 261204 彩排 「不要忘记（忘れないで）」直拍 JX CORE 演唱会（",
+      "latestTime": "1小时前 · 投稿了视频",
+      "updatedAt": "2026-12-09T04:05:47.651Z"
     },
     {
       "id": "jj_instagram",
@@ -96,10 +96,10 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": false,
-      "latest": "2026.12.07EVENT 『JAEJOONG WEDNESDAY PARTY with JAEFANS 2027』",
+      "hasNew": true,
+      "latest": "2026.12.09GOODS JAEFANS 9th ANNIVERSARY GOODS 発売決定！",
       "latestTime": null,
-      "updatedAt": "2026-12-07T04:06:30.438Z"
+      "updatedAt": "2026-12-09T04:06:00.035Z"
     }
   ]
 };
