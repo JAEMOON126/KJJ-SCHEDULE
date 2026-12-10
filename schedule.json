@@ -712,7 +712,7 @@
     "type": "concert",
     "title": "J-Party Asia Tour 「RE:AL」 · 首尔 D1",
     "region": "韩国",
-    "note": "约120分钟，8岁以上。R席 165,000 / S席 154,000 / 视听限制席 143,000韩元，Ticket Link。KODE-3 粉丝先买认证 12/11 14:00–12/15 23:59 KST，先买 12/15 20:00–23:59 KST（1人1张）；一般发售 12/16 20:00 KST 起（1人4张，含先买）。统一配送 2027-01-04。",
+    "note": "Ticket Link 独家售票。R席 165,000 / S席 154,000 / 视听限制席 143,000韩元；约120分钟，8岁以上。先买限 Weverse BOSS BABIES KODE-3 会员，每场1张：认证 北京时间 12/11 13:00–12/15 22:59，先买 12/15 19:00–22:59。一般发售 北京时间 12/16 19:00 起，剩余座位，每场最多4张（含先买）。购票页待上线，海外购票待确认。统一配送 2027-01-04。",
     "venue": "KBS Arena，首尔江西区机场大路376",
     "start": "18:00",
     "tz": "Asia/Seoul",
@@ -726,15 +726,21 @@
       {
         "url": "https://weverse.io/kimjaejoong/notice/41778",
         "label": "Weverse 公告"
+      },
+      {
+        "url": "https://www.ticketlink.co.kr/help/notice/66753",
+        "label": "Ticket Link 公告"
       }
-    ]
+    ],
+    "ticket": "https://www.ticketlink.co.kr/help/notice/66753",
+    "ticketLabel": "Ticket Link 开票公告"
   },
   {
     "date": "2027-01-24",
     "type": "concert",
     "title": "J-Party Asia Tour 「RE:AL」 · 首尔 D2",
     "region": "韩国",
-    "note": "约120分钟，8岁以上。R席 165,000 / S席 154,000 / 视听限制席 143,000韩元，Ticket Link。KODE-3 粉丝先买认证 12/11 14:00–12/15 23:59 KST，先买 12/15 20:00–23:59 KST（1人1张）；一般发售 12/16 20:00 KST 起（1人4张，含先买）。统一配送 2027-01-04。",
+    "note": "Ticket Link 独家售票。R席 165,000 / S席 154,000 / 视听限制席 143,000韩元；约120分钟，8岁以上。先买限 Weverse BOSS BABIES KODE-3 会员，每场1张：认证 北京时间 12/11 13:00–12/15 22:59，先买 12/15 19:00–22:59。一般发售 北京时间 12/16 19:00 起，剩余座位，每场最多4张（含先买）。购票页待上线，海外购票待确认。统一配送 2027-01-04。",
     "venue": "KBS Arena，首尔江西区机场大路376",
     "start": "16:00",
     "tz": "Asia/Seoul",
@@ -748,8 +754,14 @@
       {
         "url": "https://weverse.io/kimjaejoong/notice/41778",
         "label": "Weverse 公告"
+      },
+      {
+        "url": "https://www.ticketlink.co.kr/help/notice/66753",
+        "label": "Ticket Link 公告"
       }
-    ]
+    ],
+    "ticket": "https://www.ticketlink.co.kr/help/notice/66753",
+    "ticketLabel": "Ticket Link 开票公告"
   },
   {
     "date": "2027-01-26",
