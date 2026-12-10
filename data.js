@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-09T10:06:08.126Z",
+  "checkedAt": "2026-12-10T04:06:16.569Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 💚 261209 #金在中# Weverse ： 金在中｜KBS 2026 歌谣大祝祭 Global Fest",
-      "latestTime": "37分钟前",
-      "updatedAt": "2026-12-09T10:05:30.814Z"
+      "latest": "金在中 💚 261210 #金在中# ins story①更新 @金在中_Official @JJ860126JJ",
+      "latestTime": "27分钟前",
+      "updatedAt": "2026-12-10T04:05:39.637Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "📢[#公告#][#Notice#] 金在中(KIM JAE JOONG) 261218(周五) <KBS 2026 歌",
+      "latest": "LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –」 2",
       "latestTime": "1小时前",
-      "updatedAt": "2026-12-09T10:05:41.694Z"
+      "updatedAt": "2026-12-10T04:05:50.530Z"
     },
     {
       "id": "jj_chaohua",
@@ -58,7 +58,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "00:34 【金在中】LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR ",
-      "latestTime": "昨天 11:01 · 投稿了视频",
+      "latestTime": "2天前 · 投稿了视频",
       "updatedAt": "2026-12-08T04:05:46.987Z"
     },
     {
@@ -68,15 +68,15 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": true,
       "latest": "04:46 【金在中】【梦路饭拍】[4K] 261204 彩排 「不要忘记（忘れないで）」直拍 JX CORE 演唱会（",
-      "latestTime": "7小时前 · 投稿了视频",
-      "updatedAt": "2026-12-09T10:05:50.353Z"
+      "latestTime": "昨天 10:46 · 投稿了视频",
+      "updatedAt": "2026-12-10T04:05:59.341Z"
     },
     {
       "id": "jj_instagram",
       "name": "金在中 · Instagram",
       "url": "https://www.instagram.com/jj_1986_jj",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "最新帖 DguGX_NFqeR",
       "latestTime": null,
       "updatedAt": "2026-12-09T10:05:57.061Z"
@@ -96,7 +96,7 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "2026.12.09TOPICS 『JAEJOONG TUESDAY PARTY with JAEFANS 2026』映",
       "latestTime": null,
       "updatedAt": "2026-12-09T10:06:03.149Z"
