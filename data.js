@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-10T04:06:16.569Z",
+  "checkedAt": "2026-12-10T10:06:17.929Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 💚 261210 #金在中# ins story①更新 @金在中_Official @JJ860126JJ",
-      "latestTime": "27分钟前",
-      "updatedAt": "2026-12-10T04:05:39.637Z"
+      "latest": "金在中首尔场官宣 @iNKODEofficial: 📢[#公告#][#Notice#] 2027 KIM JAE JO",
+      "latestTime": "5小时前",
+      "updatedAt": "2026-12-10T10:05:40.044Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –」 2",
-      "latestTime": "1小时前",
-      "updatedAt": "2026-12-10T04:05:50.530Z"
+      "latest": "转发微博 @ENCOOORE_official: 金在中 “即使我们相隔很远，也总能找到见面的方法。” 那些曾经照亮过我",
+      "latestTime": "5小时前",
+      "updatedAt": "2026-12-10T10:05:50.934Z"
     },
     {
       "id": "jj_chaohua",
@@ -67,9 +67,9 @@ window.YT_DATA = {
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
       "hasNew": true,
-      "latest": "04:46 【金在中】【梦路饭拍】[4K] 261204 彩排 「不要忘记（忘れないで）」直拍 JX CORE 演唱会（",
-      "latestTime": "昨天 10:46 · 投稿了视频",
-      "updatedAt": "2026-12-10T04:05:59.341Z"
+      "latest": "04:57 【金在中】【梦路饭拍】[4K] 261206 金在中直拍 - 找到了+We Are!+Share the W",
+      "latestTime": "4小时前 · 投稿了视频",
+      "updatedAt": "2026-12-10T10:06:00.703Z"
     },
     {
       "id": "jj_instagram",
