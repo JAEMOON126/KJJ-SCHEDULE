@@ -540,6 +540,24 @@
     ]
   },
   {
+    "date": "2026-12-17",
+    "type": "event",
+    "title": "KBS 2026 歌谣大祝祭 金在中事前录制",
+    "region": "韩国",
+    "note": "仅 BOSS BABIES KODE-3 会员可申请；名额 400 人 + 候补 20 人，按优先顺位排列；申请已于 12/9 21:00–21:30（北京时间）结束。",
+    "venue": "KBS Arena，首尔江西区机场大路376",
+    "start": "13:50",
+    "tz": "Asia/Shanghai",
+    "tzLabel": "北京时间",
+    "source": "https://x.com/inkodeofficial/status/2130588283034009955",
+    "sources": [
+      {
+        "url": "https://weverse.io/kimjaejoong/notice/41748",
+        "label": "Weverse 公告"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "type": "event",
     "title": "金在中 Moments_VR 特展（出道 22 周年特别呈现；含常规场及香氛体验场）",
