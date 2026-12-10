@@ -708,6 +708,50 @@
     "note": "场馆未公布"
   },
   {
+    "date": "2027-01-23",
+    "type": "concert",
+    "title": "J-Party Asia Tour 「RE:AL」 · 首尔 D1",
+    "region": "韩国",
+    "note": "约120分钟，8岁以上。R席 165,000 / S席 154,000 / 视听限制席 143,000韩元，Ticket Link。KODE-3 粉丝先买认证 12/11 14:00–12/15 23:59 KST，先买 12/15 20:00–23:59 KST（1人1张）；一般发售 12/16 20:00 KST 起（1人4张，含先买）。统一配送 2027-01-04。",
+    "venue": "KBS Arena，首尔江西区机场大路376",
+    "start": "18:00",
+    "tz": "Asia/Seoul",
+    "tzLabel": "KST",
+    "source": "https://x.com/inkodeofficial/status/2130890257281548468",
+    "sources": [
+      {
+        "url": "https://x.com/inkodeofficial/status/2130890257281548468",
+        "label": "iNKODE 官宣"
+      },
+      {
+        "url": "https://weverse.io/kimjaejoong/notice/41778",
+        "label": "Weverse 公告"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-24",
+    "type": "concert",
+    "title": "J-Party Asia Tour 「RE:AL」 · 首尔 D2",
+    "region": "韩国",
+    "note": "约120分钟，8岁以上。R席 165,000 / S席 154,000 / 视听限制席 143,000韩元，Ticket Link。KODE-3 粉丝先买认证 12/11 14:00–12/15 23:59 KST，先买 12/15 20:00–23:59 KST（1人1张）；一般发售 12/16 20:00 KST 起（1人4张，含先买）。统一配送 2027-01-04。",
+    "venue": "KBS Arena，首尔江西区机场大路376",
+    "start": "16:00",
+    "tz": "Asia/Seoul",
+    "tzLabel": "KST",
+    "source": "https://x.com/inkodeofficial/status/2130890257281548468",
+    "sources": [
+      {
+        "url": "https://x.com/inkodeofficial/status/2130890257281548468",
+        "label": "iNKODE 官宣"
+      },
+      {
+        "url": "https://weverse.io/kimjaejoong/notice/41778",
+        "label": "Weverse 公告"
+      }
+    ]
+  },
+  {
     "date": "2027-01-26",
     "type": "birthday",
     "title": "JAEJOONG BIRTHDAY!!",
