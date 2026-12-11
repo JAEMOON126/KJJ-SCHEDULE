@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-10T10:06:17.929Z",
+  "checkedAt": "2026-12-11T04:06:21.428Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中首尔场官宣 @iNKODEofficial: 📢[#公告#][#Notice#] 2027 KIM JAE JO",
-      "latestTime": "5小时前",
-      "updatedAt": "2026-12-10T10:05:40.044Z"
+      "latest": "金在中 💚 #金在中# 261211 sheetaMedia X： 🌊【2026 KIM JAE JOONG CON",
+      "latestTime": "47分钟前",
+      "updatedAt": "2026-12-11T04:05:40.948Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "转发微博 @ENCOOORE_official: 金在中 “即使我们相隔很远，也总能找到见面的方法。” 那些曾经照亮过我",
-      "latestTime": "5小时前",
-      "updatedAt": "2026-12-10T10:05:50.934Z"
+      "latest": "LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –」 2",
+      "latestTime": "12-10 11:00",
+      "updatedAt": "2026-12-11T04:05:51.979Z"
     },
     {
       "id": "jj_chaohua",
@@ -58,7 +58,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "00:34 【金在中】LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR ",
-      "latestTime": "2天前 · 投稿了视频",
+      "latestTime": "3天前 · 投稿了视频",
       "updatedAt": "2026-12-08T04:05:46.987Z"
     },
     {
@@ -67,19 +67,19 @@ window.YT_DATA = {
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
       "hasNew": true,
-      "latest": "04:57 【金在中】【梦路饭拍】[4K] 261206 金在中直拍 - 找到了+We Are!+Share the W",
-      "latestTime": "4小时前 · 投稿了视频",
-      "updatedAt": "2026-12-10T10:06:00.703Z"
+      "latest": "03:44 【金在中】【梦路饭拍】[4K] 261206 金在中直拍 - Empty｜JX CORE 演唱会（横滨场） ",
+      "latestTime": "15小时前 · 投稿了视频",
+      "updatedAt": "2026-12-11T04:06:03.315Z"
     },
     {
       "id": "jj_instagram",
       "name": "金在中 · Instagram",
       "url": "https://www.instagram.com/jj_1986_jj",
       "status": "ok",
-      "hasNew": false,
-      "latest": "最新帖 DguGX_NFqeR",
+      "hasNew": true,
+      "latest": "最新帖 DgxY8b5RDpF",
       "latestTime": null,
-      "updatedAt": "2026-12-09T10:05:57.061Z"
+      "updatedAt": "2026-12-11T04:06:10.000Z"
     },
     {
       "id": "jj_weverse",
