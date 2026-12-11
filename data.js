@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-11T04:06:21.428Z",
+  "checkedAt": "2026-12-11T10:06:25.286Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 💚 #金在中# 261211 sheetaMedia X： 🌊【2026 KIM JAE JOONG CON",
-      "latestTime": "47分钟前",
-      "updatedAt": "2026-12-11T04:05:40.948Z"
+      "latest": "金在中💚 #金在中# 261211 fromm store X： 金在中（KIM JAE JOONG）官方应援棒 [S",
+      "latestTime": "3小时前",
+      "updatedAt": "2026-12-11T10:05:46.828Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –」 2",
-      "latestTime": "12-10 11:00",
-      "updatedAt": "2026-12-11T04:05:51.979Z"
+      "latest": "📢[#公告#][#Notice#] KIM JAE JOONG OFFICIAL LIGHT STICK [SECRE",
+      "latestTime": "4小时前",
+      "updatedAt": "2026-12-11T10:05:57.826Z"
     },
     {
       "id": "jj_chaohua",
@@ -68,15 +68,15 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": true,
       "latest": "03:44 【金在中】【梦路饭拍】[4K] 261206 金在中直拍 - Empty｜JX CORE 演唱会（横滨场） ",
-      "latestTime": "15小时前 · 投稿了视频",
-      "updatedAt": "2026-12-11T04:06:03.315Z"
+      "latestTime": "21小时前 · 投稿了视频",
+      "updatedAt": "2026-12-11T10:06:08.327Z"
     },
     {
       "id": "jj_instagram",
       "name": "金在中 · Instagram",
       "url": "https://www.instagram.com/jj_1986_jj",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "最新帖 DgxY8b5RDpF",
       "latestTime": null,
       "updatedAt": "2026-12-11T04:06:10.000Z"
