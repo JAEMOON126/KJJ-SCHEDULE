@@ -358,6 +358,27 @@
   {
     "date": "2026-12-11",
     "type": "event",
+    "title": "官方应援棒 SECRET KODE J-2",
+    "region": "韩国",
+    "note": "fromm store 常售。2026-12-11 14:00 北京时间（15:00 KST）开售，售完即止。灯光模式与旧款不同，改为绿色调：Green、Green Slow Blink、Green Quick Blink、Aurora。",
+    "start": "14:00",
+    "tz": "Asia/Shanghai",
+    "tzLabel": "北京时间",
+    "source": "https://x.com/inkodeofficial/status/2131267773116658124",
+    "sources": [
+      {
+        "url": "https://x.com/inkodeofficial/status/2131267773116658124",
+        "label": "iNKODE 官宣"
+      },
+      {
+        "url": "https://weverse.io/kimjaejoong/notice/41829",
+        "label": "Weverse 公告"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "type": "event",
     "title": "金在中 Moments_VR 特展（出道 22 周年特别呈现；含常规场及香氛体验场）",
     "region": "中国",
     "note": "常规场 10:30–11:30、12:30–13:30、14:00–15:00、15:30–16:30、17:00–18:00、18:30–19:30、20:00–21:00、21:30–22:30。香氛体验场每日两场，认准票面「香氛体验场」，具体时刻以购票页为准。Encooore 微信小程序独家，2026-12-03 20:00 开售。第一期 A款小卡×5。纪念票根、限拍片（拉页明信片）、档案袋、海报各×1。香氛场另附香片×1（5款随机）。展期内二刷订单可换限定语音小卡1张（以小程序订单为准）。地址：南山区科苑南路2888号华润深圳湾万象城A区L3层。观看：一人一座一设备的沉浸式观看；艺人本人不到场。支持框架眼镜（建议隐形眼镜，避免过厚过重镜框）；现场提供一次性 VR 眼罩；影院内禁止携带食品饮料；容易晕动者请谨慎购票。交通：打车建议定位「深圳湾万象城（西门）」；自驾导航「深圳湾万象城A区地下停车场」，2号电梯直达；地铁 2/8/11/13 号线后海站 M 口；高铁可到福田站或深圳北站。周边：2026-12-06 起 Encooore 微信小程序开售。公告未列完整商品，也未写截止日期。",
@@ -645,6 +666,31 @@
     "source": "https://www.eigeki.com/program/45385"
   },
   {
+    "date": "2026-12-25",
+    "type": "rerun",
+    "title": "《THE WAVE》日本圣诞夜再配信",
+    "region": "日本",
+    "note": "sheeta 再配信。20:00 JST 开播（北京时间 19:00）。开头可免费观看，无需购票。回放可看至 2027-02-10 23:59 JST（北京时间 22:59）。",
+    "start": "20:00",
+    "tz": "Asia/Tokyo",
+    "tzLabel": "JST",
+    "source": "https://x.com/sheetaMedia/status/2131222448993640856",
+    "sources": [
+      {
+        "url": "https://x.com/sheetaMedia/status/2131222448993640856",
+        "label": "sheeta 官宣"
+      },
+      {
+        "url": "https://x.com/iNKODE_JP/status/2131222571152798142",
+        "label": "iNKODE JP"
+      },
+      {
+        "url": "https://sheeta.jp/live-stream/live/sm8miKhg9ZqyVv5JyCrV34zu",
+        "label": "观看页"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "type": "concert",
     "title": "JX〈CORE〉· 釜山 D1",
@@ -712,7 +758,7 @@
     "type": "concert",
     "title": "J-Party Asia Tour 「RE:AL」 · 首尔 D1",
     "region": "韩国",
-    "note": "Ticket Link 独家售票。全座席，R席 165,000 / S席 154,000 / 视听限制席 143,000韩元；约120分钟，8岁以上。先买限 Weverse BOSS BABIES KODE-3 会员，每场1张：认证 北京时间 12/11 13:00–12/15 22:59，先买 12/15 19:00–22:59。一般发售 北京时间 12/16 19:00 起，剩余座位，每场最多4张（含先买）。购票页已上线，海外观众可在 Ticketlink Global 购买。统一配送 2027-01-04。",
+    "note": "Ticket Link 独家售票。全座席，R席 165,000 / S席 154,000 / 视听限制席 143,000韩元；约120分钟，8岁以上。先买限 Weverse BOSS BABIES KODE-3 会员，每场1张：认证 北京时间 12/11 13:00–12/15 22:59，先买 12/15 19:00–22:59。一般发售 北京时间 12/16 19:00 起，剩余座位，每场最多4张（含先买）。购票页已上线，海外观众可在 Ticketlink Global 购买。统一配送 2027-01-04。1层为平地摆椅，2层和3层为阶梯固定座。R席：1层 가·나·다·라 与 D·E·F，以及2层 A·G。S席：3层 C·H。视听限制席：3层 B·I。轮椅席自 2026-12-17 09:00 北京时间（10:00 KST）起仅电话预约，Ticket Link 客服 1588-7890。本场售票截止 1/22 16:00 北京时间。预计录制并线上直播，直播详情之后公布。",
     "venue": "KBS Arena，首尔江西区机场大路376",
     "start": "18:00",
     "tz": "Asia/Seoul",
@@ -734,6 +780,14 @@
       {
         "url": "https://www.ticketlink.co.kr/global/en/product/67584",
         "label": "Ticket Link 购票页"
+      },
+      {
+        "url": "https://weverse.io/kimjaejoong/notice/41828",
+        "label": "Weverse 详细指南"
+      },
+      {
+        "url": "https://x.com/inkodeofficial/status/2131252661349667004",
+        "label": "iNKODE 详细指南"
       }
     ],
     "ticket": "https://www.ticketlink.co.kr/global/en/product/67584",
@@ -744,7 +798,7 @@
     "type": "concert",
     "title": "J-Party Asia Tour 「RE:AL」 · 首尔 D2",
     "region": "韩国",
-    "note": "Ticket Link 独家售票。全座席，R席 165,000 / S席 154,000 / 视听限制席 143,000韩元；约120分钟，8岁以上。先买限 Weverse BOSS BABIES KODE-3 会员，每场1张：认证 北京时间 12/11 13:00–12/15 22:59，先买 12/15 19:00–22:59。一般发售 北京时间 12/16 19:00 起，剩余座位，每场最多4张（含先买）。购票页已上线，海外观众可在 Ticketlink Global 购买。统一配送 2027-01-04。",
+    "note": "Ticket Link 独家售票。全座席，R席 165,000 / S席 154,000 / 视听限制席 143,000韩元；约120分钟，8岁以上。先买限 Weverse BOSS BABIES KODE-3 会员，每场1张：认证 北京时间 12/11 13:00–12/15 22:59，先买 12/15 19:00–22:59。一般发售 北京时间 12/16 19:00 起，剩余座位，每场最多4张（含先买）。购票页已上线，海外观众可在 Ticketlink Global 购买。统一配送 2027-01-04。1层为平地摆椅，2层和3层为阶梯固定座。R席：1层 가·나·다·라 与 D·E·F，以及2层 A·G。S席：3层 C·H。视听限制席：3层 B·I。轮椅席自 2026-12-17 09:00 北京时间（10:00 KST）起仅电话预约，Ticket Link 客服 1588-7890。本场售票截止 1/23 16:00 北京时间。预计录制并线上直播，直播详情之后公布。",
     "venue": "KBS Arena，首尔江西区机场大路376",
     "start": "16:00",
     "tz": "Asia/Seoul",
@@ -766,6 +820,14 @@
       {
         "url": "https://www.ticketlink.co.kr/global/en/product/67584",
         "label": "Ticket Link 购票页"
+      },
+      {
+        "url": "https://weverse.io/kimjaejoong/notice/41828",
+        "label": "Weverse 详细指南"
+      },
+      {
+        "url": "https://x.com/inkodeofficial/status/2131252661349667004",
+        "label": "iNKODE 详细指南"
       }
     ],
     "ticket": "https://www.ticketlink.co.kr/global/en/product/67584",
