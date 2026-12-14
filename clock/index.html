@@ -200,7 +200,7 @@
     <p class="tiny" id="silentNote">iPhone 侧边静音开关打开时听不到提示音，请拨到响铃。开票前 10 秒每秒一声，开票时刻一声长音。浏览器要先点「开启提示音」才允许出声。</p>
     <p class="small" id="soundMsg"></p>
     <p class="small" id="wakeMsg"></p>
-    <p class="small" id="videoPipNote" hidden>浮窗里只有时钟。提示音仍从本页播放。切到大麦后，手机可能会把这个网页变慢或暂停，数字和提示音可能不准。</p>
+    <p class="small" id="videoPipNote" hidden>浮窗里只显示开票倒计时。提示音仍从本页播放。切到大麦后，手机可能会把这个网页变慢或暂停，数字和提示音可能不准。</p>
     <p class="note" id="videoPipFallback" hidden>这个浏览器不能开视频悬浮窗。请用安卓分屏、iPad 侧拉或分屏，或另一台设备看这个时钟。</p>
     <p class="small" id="videoPipMsg" hidden></p>
     <div class="note" id="pipMsg" hidden></div>
@@ -220,7 +220,7 @@
     <div class="usage-body">
       <ol>
         <li>这个网页不能自己浮在大麦 App 上面。可靠的办法：安卓在最近任务里把本页和大麦分成上下或左右；iPad 用侧拉或分屏；也可以把本页开在另一台手机或电脑上，对着看。</li>
-        <li>如果看得到「视频悬浮窗（iPhone/安卓可试）」，可以点一下试试。浮窗里只有时钟，提示音仍从本页播放。切到大麦之后，系统可能会让网页变慢甚至暂停，倒计时和提示音都可能不准或停下。打不开就用上面的分屏或第二台设备。没有这个按钮，说明当前浏览器不支持。</li>
+        <li>如果看得到「视频悬浮窗（iPhone/安卓可试）」，可以点一下试试。浮窗里只显示开票倒计时，提示音仍从本页播放。切到大麦之后，系统可能会让网页变慢甚至暂停，倒计时和提示音都可能不准或停下。打不开就用上面的分屏或第二台设备。没有这个按钮，说明当前浏览器不支持。</li>
         <li>打开后会自动校准，等到「校准成功」再用。可以用浏览器的「添加到主屏幕」。倒计时时打开「保持亮屏」，避免息屏。保持亮屏只在这个页面还看得到的时候有效，分屏算看得到。</li>
         <li>大麦开票请点「自定义」，填活动名称和开票时间，时区用北京时间。本页对齐的是标准时间，不能代表大麦服务器自己的钟。</li>
       </ol>
@@ -241,7 +241,7 @@
 </main>
 
 <div class="pip-host" aria-hidden="true">
-  <canvas id="pipCanvas" width="960" height="540"></canvas>
+  <canvas id="pipCanvas" width="1000" height="240"></canvas>
   <video id="pipVideo" muted playsinline webkit-playsinline preload="auto"></video>
 </div>
 
@@ -506,37 +506,37 @@
     if (!c) return;
     var ctx = c.getContext("2d");
     if (!ctx) return;
-    var w = c.width, h = c.height, pad = 40, maxW = w - pad * 2;
+    var w = c.width, h = c.height, pad = 36;
     ctx.fillStyle = view.clickNow ? "#14233f" : "#0f1115";
     ctx.fillRect(0, 0, w, h);
     ctx.fillStyle = view.clickNow ? "#7aa7ff" : "#1f5fd1";
-    ctx.fillRect(0, 0, w, 12);
-    ctx.fillStyle = view.statusCls === "bad" ? "#ff6b6b" : view.statusCls === "ok" ? "#4cc26a" : "#a0a6b0";
-    ctx.font = "600 30px PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif";
-    ctx.fillText(view.status || "", pad, 58);
-    function line(text, y, weight, maxPx, color) {
-      var size = maxPx;
-      var stack = "ui-monospace, SFMono-Regular, Menlo, Consolas, PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif";
-      ctx.font = weight + " " + size + "px " + stack;
-      while (size > 26 && ctx.measureText(text).width > maxW) {
-        size -= 2;
-        ctx.font = weight + " " + size + "px " + stack;
-      }
-      ctx.fillStyle = color;
-      ctx.fillText(text, pad, y);
-      return size;
+    ctx.fillRect(0, 0, w, 10);
+    var stack = "ui-monospace, SFMono-Regular, Menlo, Consolas, PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif";
+    var zh = "PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif";
+    var invalid = view.cdLbl === "自定义时间格式不对";
+    var passed = view.cdLbl === "开票已过";
+    var label = invalid ? "时间不对" : view.clickNow ? "现在点击！" : passed ? "开票已过" : "距开票";
+    var text = invalid ? "--:--" : (view.cd || "--:--.---");
+    ctx.textBaseline = "middle";
+    ctx.font = "600 64px " + zh;
+    var lw = ctx.measureText(label).width;
+    var gap = 28, maxW = w - pad * 2 - lw - gap;
+    var size = 176;
+    ctx.font = "700 " + size + "px " + stack;
+    while (size > 60 && ctx.measureText(text).width > maxW) {
+      size -= 4;
+      ctx.font = "700 " + size + "px " + stack;
     }
-    ctx.fillStyle = "#9aa3b2";
-    ctx.font = "600 28px PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif";
-    ctx.fillText("北京时间", pad, 112);
-    var bj = (view.bj || "--:--:--") + (view.bjFrac || "");
-    line(bj, 210, "700", 108, "#f4f7fb");
-    ctx.fillStyle = "#9aa3b2";
-    ctx.font = "600 28px PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif";
-    ctx.fillText(view.cdLbl || "距开票", pad, 268);
-    line(view.cd || "--:--.---", 380, "700", 120, view.clickNow ? "#9ebfff" : "#ffffff");
-    var click = (view.clickLbl || "建议点击") + "  " + (view.click || "--") + (view.clickState ? "  " + view.clickState : "");
-    line(click, 470, "700", 42, view.clickNow ? "#d6e4ff" : "#d5dbe6");
+    var tw = ctx.measureText(text).width;
+    var x = (w - (lw + gap + tw)) / 2;
+    var cy = h / 2 + 5;
+    ctx.font = "600 64px " + zh;
+    ctx.fillStyle = view.clickNow ? "#9ebfff" : passed ? "#a0a6b0" : "#9aa3b2";
+    ctx.fillText(label, x, cy + 14);
+    ctx.font = "700 " + size + "px " + stack;
+    ctx.fillStyle = invalid ? "#ff6b6b" : view.clickNow ? "#9ebfff" : "#ffffff";
+    ctx.fillText(text, x + lw + gap, cy);
+    ctx.textBaseline = "alphabetic";
   }
 
   function maybeDraw(force) {
