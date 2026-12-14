@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="抢票时钟">
+<meta name="format-detection" content="telephone=no">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="对照标准时间的开票倒计时。只是时钟，不会操作大麦或其他购票 App。">
+<title>抢票时间校准器</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root { color-scheme: light dark; --bg:#ffffff; --fg:#15171a; --sub:#5b616b; --card:#f2f3f5; --line:#d9dce1; --ok:#1a7f37; --bad:#c62828; --accent:#1f5fd1; --accentbg:#e3ecfd; --onaccent:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f1115; --fg:#f1f3f5; --sub:#a0a6b0; --card:#1a1d23; --line:#2c313a; --ok:#4cc26a; --bad:#ff6b6b; --accent:#7aa7ff; --accentbg:#1c2a47; --onaccent:#0f1115; } }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    overflow-x: hidden;
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+  main { max-width: 860px; margin: 0 auto; padding: max(12px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom)); }
+  h1 { font-size: clamp(20px, 5.2vw, 26px); margin: 0; line-height: 1.2; }
+  h2 { font-size: 17px; margin: 0; }
+  .sub { color: var(--sub); font-size: 14px; margin: 6px 0 0; line-height: 1.45; }
+  header { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 8px 12px; margin-bottom: 12px; }
+  header .titles { flex: 1 1 200px; min-width: 0; }
+  section, .card {
+    border: 1px solid var(--line); border-radius: 14px; padding: 14px;
+    margin-bottom: 12px;
+  }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; font-weight: 700; line-height: 1; letter-spacing: -0.03em; }
+  .digits { max-width: 100%; white-space: nowrap; }
+  .clocks { display: flex; flex-direction: column; gap: 8px; }
+  .clock { min-width: 0; max-width: 100%; }
+  .lbl { color: var(--sub); font-size: 13px; margin-bottom: 4px; }
+  #bj { font-size: clamp(40px, 12.6vw, 76px); }
+  #kst { font-size: clamp(22px, 6.4vw, 40px); color: var(--sub); }
+  .frac { font-size: .46em; font-weight: 650; color: var(--sub); letter-spacing: 0; }
+  #cd .frac { color: inherit; opacity: .72; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  button, .switch {
+    font: inherit; font-size: 15px; font-weight: 650; padding: 10px 12px; border-radius: 10px;
+    border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer;
+    min-height: 44px; touch-action: manipulation;
+  }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  @media (prefers-color-scheme: dark) { button.primary { color: #0f1115; } }
+  button[aria-pressed="true"] { outline: 2px solid var(--accent); outline-offset: 1px; }
+  button:disabled { opacity: .5; cursor: default; }
+  button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .pill { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; background: var(--card); max-width: 100%; }
+  .pill.ok { color: var(--ok); } .pill.bad { color: var(--bad); }
+  .note { font-size: 14px; margin: 8px 0 0; line-height: 1.5; }
+  .small, .tiny { font-size: 13px; color: var(--sub); margin: 6px 0 0; line-height: 1.45; }
+  .tiny { font-size: 12px; }
+  label.field { font-size: 13px; color: var(--sub); display: flex; flex-direction: column; gap: 4px; flex: 1 1 160px; min-width: 0; }
+  input[type=text], input[type=number], select {
+    font: inherit; font-size: 16px; padding: 10px; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--bg); color: var(--fg); width: 100%; min-height: 44px;
+  }
+  input[type=number] { max-width: 140px; }
+  .presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  .presets button { flex: 1 1 auto; text-align: center; }
+  .presets .compact { display: none; }
+  #cdWrap { margin-top: 10px; }
+  #cd { font-size: clamp(52px, 16.5vw, 92px); }
+  #cd .cdh { font-size: .42em; font-weight: 700; }
+  #targetName { font-size: 14px; color: var(--sub); margin-top: 10px; line-height: 1.4; }
+  .clickbox { margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: var(--card); }
+  .clickbox.now { background: var(--accentbg); }
+  #clickTime { font-size: clamp(18px, 5vw, 32px); white-space: normal; }
+  #clickState { margin-top: 4px; font-weight: 750; font-size: 16px; }
+  .clickbox.now #clickState { color: var(--accent); }
+  details summary { cursor: pointer; font-weight: 750; font-size: 16px; min-height: 44px; display: flex; align-items: center; }
+  .usage summary { font-size: 16px; }
+  li { margin: 4px 0; line-height: 1.5; }
+  a { color: var(--accent); }
+  .usage { background: var(--card); }
+  .usage ol, .tips ul { margin: 8px 0 0; padding-left: 1.2em; }
+  .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+  .actions button { width: 100%; }
+  #soundBtn, #videoPipBtn { grid-column: 1 / -1; }
+  .switch { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; background: transparent; border: 0; padding: 0; font-weight: 600; color: var(--fg); }
+  .pip-host { position: fixed; left: 0; bottom: 0; width: 8px; height: 8px; overflow: hidden; opacity: 0.02; pointer-events: none; }
+  .pip-host canvas, .pip-host video { width: 160px; height: 90px; }
+  @media (min-width: 800px) {
+    .clocks { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 8px 28px; }
+    .actions { display: flex; flex-wrap: wrap; }
+    .actions button { width: auto; }
+    #soundBtn, #videoPipBtn { grid-column: auto; }
+    main { padding-top: 24px; }
+  }
+  @media (min-height: 431px) {
+    .usage .usage-body { display: block !important; }
+    .usage summary { list-style: none; }
+    .usage summary::-webkit-details-marker { display: none; }
+  }
+  @media (max-height: 430px) {
+    main { padding: 4px 8px 6px; }
+    h1 { font-size: 15px; }
+    .sub, #calDetail, .serverNote, .manual, .tips, #soundMsg, #wakeMsg, .desktop-only { display: none !important; }
+    header { margin-bottom: 4px; }
+    section, .card { padding: 6px 8px; margin-bottom: 6px; border-radius: 10px; }
+    .lbl { font-size: 10px; margin-bottom: 1px; }
+    .clocks { flex-direction: row; align-items: baseline; gap: 6px 10px; }
+    #bj { font-size: clamp(26px, 8.2vw, 36px); }
+    #kst { font-size: clamp(14px, 4vw, 18px); }
+    #cdWrap { margin-top: 4px; }
+    #cd { font-size: clamp(34px, 11.5vw, 48px); }
+    #targetName { margin-top: 4px; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .clickbox { margin-top: 4px; padding: 4px 8px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
+    #clickTime { font-size: 15px; }
+    #clickState { margin-top: 0; font-size: 14px; }
+    .presets { flex-wrap: wrap; overflow: visible; margin-bottom: 4px; gap: 6px; }
+    .presets button { flex: 1 1 auto; min-height: 32px; padding: 4px 8px; font-size: 12px; }
+    .presets .full { display: none; }
+    .presets .compact { display: inline; }
+    .actions { margin-top: 6px; gap: 4px; }
+    .actions button, .switch { min-height: 32px; padding: 4px 8px; font-size: 12px; }
+    #soundBtn { min-height: 34px; }
+    .note, .small { margin-top: 4px; font-size: 11px; }
+    .field-lead { margin-top: 0; }
+    label.field { gap: 2px; }
+    input[type=text], input[type=number], select { min-height: 32px; padding: 4px 8px; }
+    .usage { padding: 2px 8px; }
+    .usage summary { min-height: 28px; font-size: 12px; }
+    .usage:not([open]) > .usage-body { display: none !important; }
+    .tiny { margin-top: 2px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="titles">
+      <h1>抢票时间校准器</h1>
+      <p class="sub">只是时钟，不会操作大麦或其他购票 App，也不碰账号。</p>
+    </div>
+    <span class="pill" id="calPill">校准中…</span>
+  </header>
+
+  <section class="hero">
+    <div class="clocks">
+      <div class="clock">
+        <div class="lbl" id="bjDate">北京时间（UTC+8）</div>
+        <div class="mono digits" id="bj">--:--:--<span class="frac">.---</span></div>
+      </div>
+      <div class="clock">
+        <div class="lbl" id="kstDate">韩国时间 KST（UTC+9）</div>
+        <div class="mono digits" id="kst">--:--:--<span class="frac">.---</span></div>
+      </div>
+    </div>
+    <div id="targetName"></div>
+    <div id="cdWrap">
+      <div class="lbl" id="cdLbl">距开票还有</div>
+      <div class="mono digits" id="cd" role="timer"><span class="cdh" id="cdH"></span><span id="cdBody">--:--</span><span class="frac" id="cdF">.---</span></div>
+    </div>
+    <div class="clickbox" id="clickbox">
+      <div class="lbl" id="clickLbl">建议点击时刻</div>
+      <div class="mono" id="clickTime">--:--:--.---</div>
+      <div id="clickState"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="presets">
+      <button type="button" data-preset="pre" aria-pressed="true"><span class="full">Ticketlink 12/15 19:00 先买</span><span class="compact">12/15 先买</span></button>
+      <button type="button" data-preset="gen" aria-pressed="false"><span class="full">Ticketlink 12/16 19:00 一般</span><span class="compact">12/16 一般</span></button>
+      <button type="button" data-preset="custom" aria-pressed="false"><span class="full">自定义 · 大麦</span><span class="compact">自定义</span></button>
+    </div>
+    <div class="row" id="customRow" hidden>
+      <label class="field">活动名称（可不填）<input type="text" id="customName" value="" placeholder="例如：大麦 演唱会" maxlength="80"></label>
+      <label class="field">开票时间<input type="text" id="custom" value="2026-12-15 19:00:00" placeholder="2026-12-15 19:00:00" inputmode="numeric" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+      <label class="field">时区<select id="customTz"><option value="8" selected>北京时间（UTC+8）</option><option value="9k">韩国时间 KST（UTC+9）</option><option value="9j">日本时间 JST（UTC+9）</option></select></label>
+    </div>
+    <p class="small" id="customSaved" hidden>自定义会记在这台设备上，下次打开还在。</p>
+    <div class="row field-lead">
+      <label class="field">提前量（秒）<input type="number" id="lead" value="0.3" step="0.05" min="0" inputmode="decimal"></label>
+    </div>
+    <div class="actions">
+      <button type="button" class="primary" id="soundBtn">开启提示音</button>
+      <button type="button" id="wakeBtn" aria-pressed="false">保持亮屏</button>
+      <button type="button" id="recal">重新校准</button>
+      <button type="button" id="videoPipBtn" hidden>视频悬浮窗（iPhone/安卓可试）</button>
+      <button type="button" id="pipBtn" class="primary" hidden>悬浮窗</button>
+    </div>
+    <label class="switch" for="soundToggle"><input type="checkbox" id="soundToggle"> 提示音</label>
+    <p class="tiny" id="silentNote">iPhone 侧边静音开关打开时听不到提示音，请拨到响铃。开票前 10 秒每秒一声，开票时刻一声长音。浏览器要先点「开启提示音」才允许出声。</p>
+    <p class="small" id="soundMsg"></p>
+    <p class="small" id="wakeMsg"></p>
+    <p class="small" id="videoPipNote" hidden>浮窗里只有时钟。提示音仍从本页播放。切到大麦后，手机可能会把这个网页变慢或暂停，数字和提示音可能不准。</p>
+    <p class="note" id="videoPipFallback" hidden>这个浏览器不能开视频悬浮窗。请用安卓分屏、iPad 侧拉或分屏，或另一台设备看这个时钟。</p>
+    <p class="small" id="videoPipMsg" hidden></p>
+    <div class="note" id="pipMsg" hidden></div>
+    <p class="note" id="calDetail"></p>
+    <p class="note serverNote">Ticketlink 服务器时钟：12/14 14:45（北京时间）实测，与标准时间相差在 −144 ms 到 +129 ms 之间，估计接近 0 ms，所以这里直接用标准时间，没有另加修正。</p>
+    <details class="manual" style="margin-top:8px">
+      <summary>手动修正（可选）</summary>
+      <div class="row">
+        <label class="field">在自动校准基础上再加（毫秒，正数 = 往后调）<input type="number" id="manual" value="0" step="10" inputmode="numeric"></label>
+      </div>
+      <p class="small">如果用别的对照发现仍有偏差，可以在这里微调。</p>
+    </details>
+  </section>
+
+  <details class="usage card" id="usage">
+    <summary>手机上怎么用（大麦等 App）</summary>
+    <div class="usage-body">
+      <ol>
+        <li>这个网页不能自己浮在大麦 App 上面。可靠的办法：安卓在最近任务里把本页和大麦分成上下或左右；iPad 用侧拉或分屏；也可以把本页开在另一台手机或电脑上，对着看。</li>
+        <li>如果看得到「视频悬浮窗（iPhone/安卓可试）」，可以点一下试试。浮窗里只有时钟，提示音仍从本页播放。切到大麦之后，系统可能会让网页变慢甚至暂停，倒计时和提示音都可能不准或停下。打不开就用上面的分屏或第二台设备。没有这个按钮，说明当前浏览器不支持。</li>
+        <li>打开后会自动校准，等到「校准成功」再用。可以用浏览器的「添加到主屏幕」。倒计时时打开「保持亮屏」，避免息屏。保持亮屏只在这个页面还看得到的时候有效，分屏算看得到。</li>
+        <li>大麦开票请点「自定义」，填活动名称和开票时间，时区用北京时间。本页对齐的是标准时间，不能代表大麦服务器自己的钟。</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="tips card">
+    <summary>抢票小提示</summary>
+    <ul>
+      <li>用电脑 Chrome，提前 15 分钟登录 Ticketlink Global，停在购票页。</li>
+      <li>进了排队别刷新，刷新会掉到队尾。</li>
+      <li>提前定好座位区域和两个备选，看到能买的先点下。</li>
+      <li>验证码看清再输；付款方式和境外支付提前确认好。</li>
+      <li>同一个账号别在多台设备上同时排队。</li>
+    </ul>
+    <p><a href="https://www.ticketlink.co.kr/global/en/product/67584" target="_blank" rel="noopener">Ticketlink Global 购票页</a></p>
+  </details>
+</main>
+
+<div class="pip-host" aria-hidden="true">
+  <canvas id="pipCanvas" width="960" height="540"></canvas>
+  <video id="pipVideo" muted playsinline webkit-playsinline preload="auto"></video>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var TICKETLINK_FIX_MS = 0;
+  var CF = "https://cloudflare.com/cdn-cgi/trace";
+  var TIMEAPI = "https://timeapi.io/api/Time/current/zone?timeZone=UTC";
+  var PRESETS = { pre: Date.UTC(2026, 11, 15, 11, 0, 0), gen: Date.UTC(2026, 11, 16, 11, 0, 0) };
+  var PRESET_NAMES = {
+    pre: "Ticketlink RE:AL · 12/15 19:00 北京时间 · 会员先买",
+    gen: "Ticketlink RE:AL · 12/16 19:00 北京时间 · 一般发售"
+  };
+  var STORE_KEY = "ticketclock.settings.v1";
+  var $ = function (id) { return document.getElementById(id); };
+
+  var cal = { state: "running" };
+  var manual = 0;
+  var preset = "pre";
+  var audioCtx = null, soundOn = false, lastBeep = -999;
+  var pipWin = null, popupWin = null;
+  var pipStream = null, videoPipOn = false, pipAttempt = 0;
+  var wakeLock = null, wakeWanted = false;
+  var rafId = 0, bgTimer = 0, lastFitKey = "", lastDraw = 0;
+  var shortUi = window.matchMedia("(max-width: 520px), (max-height: 430px)");
+  var view = {
+    bj: "--:--:--", bjFrac: ".---", cdLbl: "距开票还有", cd: "--:--.---",
+    clickLbl: "建议点击时刻", click: "--:--:--.---", clickState: "", clickNow: false,
+    status: "校准中…", statusCls: "", name: ""
+  };
+
+  function pad(n, w) { return String(Math.floor(Math.abs(n))).padStart(w || 2, "0"); }
+  function parts(ms, tz) {
+    var d = new Date(ms + tz * 3600000);
+    return {
+      date: d.getUTCFullYear() + "-" + pad(d.getUTCMonth() + 1) + "-" + pad(d.getUTCDate()),
+      time: pad(d.getUTCHours()) + ":" + pad(d.getUTCMinutes()) + ":" + pad(d.getUTCSeconds()),
+      frac: "." + pad(d.getUTCMilliseconds(), 3)
+    };
+  }
+  function tzHours() { var v = $("customTz").value; return v === "8" ? 8 : 9; }
+  function tzLabel() { var v = $("customTz").value; return v === "8" ? "北京时间" : v === "9k" ? "KST" : "JST"; }
+  function parseInTz(s, off) {
+    var m = String(s).trim().match(/^(\d{4})-(\d{1,2})-(\d{1,2})[ T](\d{1,2}):(\d{2})(?::(\d{2}))?$/);
+    if (!m) return null;
+    var t = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4] - off, +m[5], m[6] ? +m[6] : 0);
+    return isFinite(t) ? t : null;
+  }
+  function target() { return preset === "custom" ? parseInTz($("custom").value, tzHours()) : PRESETS[preset]; }
+  function targetName() {
+    if (preset !== "custom") return PRESET_NAMES[preset];
+    var n = $("customName").value.trim();
+    var t = $("custom").value.trim();
+    return (n ? n + " · " : "自定义 · ") + t + " " + tzLabel();
+  }
+  function isIOS() {
+    var ua = navigator.userAgent || "";
+    if (/iPad|iPhone|iPod/.test(ua)) return true;
+    return navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
+  }
+  function isMobileDevice() {
+    var ua = navigator.userAgent || "";
+    if (/Android|iPhone|iPad|iPod|Mobile/i.test(ua)) return true;
+    if (isIOS()) return true;
+    try {
+      return window.matchMedia("(pointer: coarse)").matches && window.matchMedia("(hover: none)").matches;
+    } catch (e) { return false; }
+  }
+  function splitDur(ms) {
+    var neg = ms < 0;
+    var a = Math.abs(ms);
+    var h = Math.floor(a / 3600000);
+    var m = Math.floor(a % 3600000 / 60000);
+    var s = Math.floor(a % 60000 / 1000);
+    var f = Math.floor(a % 1000);
+    var sign = neg ? "+" : "";
+    return {
+      full: sign + (h > 0 ? h + ":" : "") + pad(m) + ":" + pad(s) + "." + pad(f, 3),
+      h: h > 0 ? (sign + h + ":") : (neg ? "+" : ""),
+      body: pad(m) + ":" + pad(s),
+      f: "." + pad(f, 3)
+    };
+  }
+  function saveSettings() {
+    try {
+      localStorage.setItem(STORE_KEY, JSON.stringify({
+        preset: preset,
+        name: $("customName").value,
+        time: $("custom").value,
+        tz: $("customTz").value,
+        lead: $("lead").value,
+        wake: wakeWanted
+      }));
+    } catch (e) {}
+  }
+  function loadSettings() {
+    try {
+      var s = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
+      if (!s) return;
+      if (typeof s.name === "string") $("customName").value = s.name;
+      if (typeof s.time === "string") $("custom").value = s.time;
+      if (s.tz === "8" || s.tz === "9k" || s.tz === "9j") $("customTz").value = s.tz;
+      if (typeof s.lead === "string" && s.lead !== "") $("lead").value = s.lead;
+      if (s.preset === "pre" || s.preset === "gen" || s.preset === "custom") preset = s.preset;
+      if (s.wake === true) wakeWanted = true;
+    } catch (e) {}
+    setPresetUI();
+    paintWake();
+  }
+  function setPresetUI() {
+    Array.prototype.forEach.call(document.querySelectorAll("button[data-preset]"), function (x) {
+      x.setAttribute("aria-pressed", x.getAttribute("data-preset") === preset ? "true" : "false");
+    });
+    $("customRow").hidden = preset !== "custom";
+    $("customSaved").hidden = preset !== "custom";
+  }
+  function corrOffset() { return (cal.state === "ok" ? cal.offset : 0) + TICKETLINK_FIX_MS + manual; }
+  function nowCorrected() { return Date.now() + corrOffset(); }
+
+  function fetchT(url, ms) {
+    var ctl = new AbortController();
+    var id = setTimeout(function () { ctl.abort(); }, ms);
+    return fetch(url, { cache: "no-store", signal: ctl.signal }).finally(function () { clearTimeout(id); });
+  }
+  function median(a) { var b = a.slice().sort(function (x, y) { return x - y; }); return b[Math.floor(b.length / 2)]; }
+
+  async function calibrateCloudflare() {
+    var rows = [], fails = 0;
+    var end = performance.now() + 5000;
+    while (performance.now() < end) {
+      var t0 = Date.now(), p0 = performance.now();
+      try {
+        var res = await fetchT(CF + "?_=" + Math.random().toString(36).slice(2), 4000);
+        var txt = await res.text();
+        var p1 = performance.now();
+        var m = txt.match(/ts=(\d+)/);
+        if (m) rows.push({ mid: t0 + (p1 - p0) / 2, ts: Number(m[1]), rtt: p1 - p0 });
+      } catch (e) { fails++; if (fails >= 3 && rows.length === 0) throw new Error("连不上 Cloudflare"); }
+    }
+    var bounds = [];
+    for (var i = 1; i < rows.length; i++) {
+      if (rows[i].ts > rows[i - 1].ts && rows[i].ts - rows[i - 1].ts <= 2) {
+        bounds.push(rows[i].ts * 1000 - (rows[i].mid + rows[i - 1].mid) / 2);
+      }
+    }
+    if (bounds.length < 2) throw new Error("没有捕捉到足够的整秒跳变");
+    var off = median(bounds);
+    var gaps = [];
+    for (var j = 1; j < rows.length; j++) gaps.push(rows[j].mid - rows[j - 1].mid);
+    var spread = Math.max.apply(null, bounds) - Math.min.apply(null, bounds);
+    var acc = Math.max(median(gaps) / 2, spread / 2) + 10;
+    return { source: "Cloudflare", offset: off, acc: acc, samples: rows.length, boundaries: bounds.length, rtt: Math.min.apply(null, rows.map(function (r) { return r.rtt; })) };
+  }
+
+  async function calibrateTimeapi() {
+    var ok = [], lastErr = "";
+    for (var i = 0; i < 6; i++) {
+      try {
+        var t0 = Date.now(), p0 = performance.now();
+        var res = await fetchT(TIMEAPI + "&_=" + Math.random().toString(36).slice(2), 6000);
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        var j = await res.json();
+        var p1 = performance.now();
+        var server = Date.parse(String(j.dateTime).replace(/(\.\d{3})\d*$/, "$1") + "Z");
+        if (!isFinite(server)) throw new Error("时间解析失败");
+        var rtt = p1 - p0;
+        ok.push({ offset: server + rtt / 2 - (t0 + rtt), rtt: rtt });
+      } catch (e) { lastErr = e && e.message ? e.message : String(e); }
+    }
+    if (!ok.length) throw new Error(lastErr || "无响应");
+    ok.sort(function (a, b) { return a.rtt - b.rtt; });
+    return { source: "timeapi.io", offset: ok[0].offset, acc: ok[0].rtt / 2 + 20, samples: ok.length, rtt: ok[0].rtt };
+  }
+
+  var runId = 0;
+  async function calibrate() {
+    var id = ++runId;
+    cal = { state: "running" }; renderStatus();
+    var err1 = "";
+    try {
+      var c = await calibrateCloudflare();
+      if (id !== runId) return;
+      cal = Object.assign({ state: "ok", at: Date.now() }, c); renderStatus(); return;
+    } catch (e) { err1 = e && e.message ? e.message : String(e); }
+    try {
+      var t = await calibrateTimeapi();
+      if (id !== runId) return;
+      cal = Object.assign({ state: "ok", at: Date.now() }, t); renderStatus(); return;
+    } catch (e2) {
+      if (id !== runId) return;
+      cal = { state: "fail", reason: "Cloudflare：" + err1 + "；timeapi.io：" + (e2 && e2.message ? e2.message : String(e2)) };
+      renderStatus();
+    }
+  }
+
+  function signed(ms) { var r = Math.round(ms); return (r > 0 ? "+" : r < 0 ? "−" : "") + Math.abs(r) + " ms"; }
+  function renderStatus() {
+    var pill = $("calPill"), d = $("calDetail");
+    pill.className = "pill";
+    if (cal.state === "running") { pill.textContent = "校准中…"; d.textContent = "正在对照标准时间，大约需要 5 秒。"; }
+    else if (cal.state === "ok") {
+      pill.textContent = "校准成功"; pill.classList.add("ok");
+      var o = cal.offset;
+      d.textContent = "时间源 " + cal.source + "：本机时钟" + (o > 0.5 ? "慢了 " : o < -0.5 ? "快了 " : "偏差 ") + Math.abs(Math.round(o)) + " ms（修正 " + signed(o) + "），精度约 ±" + Math.round(cal.acc) + " ms。" +
+        (cal.source === "Cloudflare" ? "采样 " + cal.samples + " 次，捕捉到 " + cal.boundaries + " 次整秒跳变，最快往返 " + Math.round(cal.rtt) + " ms。" : "成功采样 " + cal.samples + "/6 次，最快往返 " + Math.round(cal.rtt) + " ms。") +
+        "校准时刻 " + parts(cal.at, 8).time + "（北京时间）。";
+    } else {
+      pill.textContent = "校准失败 · 显示的是未校准的本机时间"; pill.classList.add("bad");
+      d.textContent = "没能连上时间源（" + cal.reason + "）。请检查网络后点「重新校准」。";
+    }
+    $("recal").disabled = cal.state === "running";
+    if (cal.state === "running") { view.status = "校准中…"; view.statusCls = ""; }
+    else if (cal.state === "ok") { view.status = "校准成功 · " + cal.source + " · ±" + Math.round(cal.acc) + " ms"; view.statusCls = "ok"; }
+    else { view.status = "校准失败 · 未校准的本机时间"; view.statusCls = "bad"; }
+  }
+
+  function beep(finalTone) {
+    if (!audioCtx) return;
+    var o = audioCtx.createOscillator(), g = audioCtx.createGain();
+    o.type = "sine"; o.frequency.value = finalTone ? 1320 : 880;
+    var t = audioCtx.currentTime, dur = finalTone ? 0.6 : 0.09;
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(0.5, t + 0.01);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g); g.connect(audioCtx.destination);
+    o.start(t); o.stop(t + dur + 0.02);
+  }
+
+  function setDigits(id, time, frac) {
+    var el = $(id);
+    el.textContent = "";
+    el.appendChild(document.createTextNode(time));
+    var s = document.createElement("span");
+    s.className = "frac";
+    s.textContent = frac;
+    el.appendChild(s);
+  }
+
+  function fitLine(el) {
+    if (!el || el.clientWidth < 20) return;
+    el.style.fontSize = "";
+    var guard = 0;
+    while (el.scrollWidth > el.clientWidth + 1 && guard < 24) {
+      var cur = parseFloat(window.getComputedStyle(el).fontSize) || 16;
+      if (cur <= 18) break;
+      el.style.fontSize = (cur - 2) + "px";
+      guard++;
+    }
+  }
+  function maybeFit() {
+    var key = ($("cdH").textContent || "") + "|" + window.innerWidth + "|" + window.innerHeight + "|" + ($("clickTime").textContent || "").length;
+    if (key === lastFitKey) return;
+    lastFitKey = key;
+    fitLine($("bj"));
+    fitLine($("kst"));
+    fitLine($("cd"));
+  }
+
+  function drawPipCanvas() {
+    var c = $("pipCanvas");
+    if (!c) return;
+    var ctx = c.getContext("2d");
+    if (!ctx) return;
+    var w = c.width, h = c.height, pad = 40, maxW = w - pad * 2;
+    ctx.fillStyle = view.clickNow ? "#14233f" : "#0f1115";
+    ctx.fillRect(0, 0, w, h);
+    ctx.fillStyle = view.clickNow ? "#7aa7ff" : "#1f5fd1";
+    ctx.fillRect(0, 0, w, 12);
+    ctx.fillStyle = view.statusCls === "bad" ? "#ff6b6b" : view.statusCls === "ok" ? "#4cc26a" : "#a0a6b0";
+    ctx.font = "600 30px PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif";
+    ctx.fillText(view.status || "", pad, 58);
+    function line(text, y, weight, maxPx, color) {
+      var size = maxPx;
+      var stack = "ui-monospace, SFMono-Regular, Menlo, Consolas, PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif";
+      ctx.font = weight + " " + size + "px " + stack;
+      while (size > 26 && ctx.measureText(text).width > maxW) {
+        size -= 2;
+        ctx.font = weight + " " + size + "px " + stack;
+      }
+      ctx.fillStyle = color;
+      ctx.fillText(text, pad, y);
+      return size;
+    }
+    ctx.fillStyle = "#9aa3b2";
+    ctx.font = "600 28px PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif";
+    ctx.fillText("北京时间", pad, 112);
+    var bj = (view.bj || "--:--:--") + (view.bjFrac || "");
+    line(bj, 210, "700", 108, "#f4f7fb");
+    ctx.fillStyle = "#9aa3b2";
+    ctx.font = "600 28px PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif";
+    ctx.fillText(view.cdLbl || "距开票", pad, 268);
+    line(view.cd || "--:--.---", 380, "700", 120, view.clickNow ? "#9ebfff" : "#ffffff");
+    var click = (view.clickLbl || "建议点击") + "  " + (view.click || "--") + (view.clickState ? "  " + view.clickState : "");
+    line(click, 470, "700", 42, view.clickNow ? "#d6e4ff" : "#d5dbe6");
+  }
+
+  function maybeDraw(force) {
+    if (!pipStream && !force) return;
+    var n = performance.now();
+    if (!force && n - lastDraw < 50) return;
+    lastDraw = n;
+    drawPipCanvas();
+  }
+
+  function update() {
+    var c = nowCorrected();
+    var bj = parts(c, 8), ks = parts(c, 9);
+    setDigits("bj", bj.time, bj.frac);
+    setDigits("kst", ks.time, ks.frac);
+    var compactLbl = shortUi.matches;
+    $("bjDate").textContent = compactLbl ? ("北京 " + bj.date.slice(5)) : ("北京时间（UTC+8）· " + bj.date);
+    $("kstDate").textContent = compactLbl ? ("KST " + ks.date.slice(5)) : ("韩国时间 KST（UTC+9）· " + ks.date);
+    view.bj = bj.time; view.bjFrac = bj.frac;
+    var name = targetName();
+    $("targetName").textContent = "目标：" + name;
+    view.name = name;
+    var tgt = target();
+    if (tgt === null || !isFinite(tgt)) {
+      $("cdLbl").textContent = "时间写成 2026-12-15 19:00:00";
+      $("cdH").textContent = "";
+      $("cdBody").textContent = "--:--";
+      $("cdF").textContent = ".---";
+      $("clickTime").textContent = "--:--:--.---";
+      $("clickState").textContent = "";
+      $("clickbox").classList.remove("now");
+      view.cd = "--:--.---"; view.cdLbl = "自定义时间格式不对";
+      view.click = "--:--:--.---"; view.clickState = ""; view.clickNow = false;
+      view.clickLbl = "建议点击";
+    } else {
+      var remain = tgt - c;
+      var dur = splitDur(remain);
+      $("cdLbl").textContent = remain >= 0 ? "距开票还有" : "开票已过";
+      $("cdH").textContent = dur.h;
+      $("cdBody").textContent = dur.body;
+      $("cdF").textContent = dur.f;
+      var lead = Number($("lead").value); if (!isFinite(lead) || lead < 0) lead = 0.3;
+      var clickAt = tgt - lead * 1000, toClick = clickAt - c;
+      var cb = parts(clickAt, 8), ck = parts(clickAt, 9);
+      $("clickLbl").textContent = "建议点击时刻（开票前 " + lead + " 秒）";
+      view.cdLbl = remain >= 0 ? "距开票还有" : "开票已过";
+      view.cd = dur.full;
+      view.clickLbl = "建议点击（提前 " + lead + " 秒）";
+      view.click = cb.time + cb.frac;
+      var showKst = !compactLbl;
+      $("clickTime").textContent = showKst ? (cb.time + cb.frac + " 北京 · " + ck.time + ck.frac + " KST") : (cb.time + cb.frac + " 北京");
+      var box = $("clickbox");
+      if (toClick > 0) {
+        var leftTxt = toClick > 60000 ? splitDur(toClick).full.replace(/\.\d{3}$/, "") : ((toClick / 1000).toFixed(3) + " 秒");
+        $("clickState").textContent = "距建议点击还有 " + leftTxt;
+        box.classList.remove("now");
+        view.clickState = "还有 " + leftTxt;
+        view.clickNow = false;
+      } else if (remain > -1500) {
+        $("clickState").textContent = "现在点击！";
+        box.classList.add("now");
+        view.clickState = "现在点击！";
+        view.clickNow = true;
+      } else {
+        $("clickState").textContent = "已过";
+        box.classList.remove("now");
+        view.clickState = "已过";
+        view.clickNow = false;
+      }
+      if (soundOn && audioCtx) {
+        if (c < tgt - 11000) lastBeep = -999;
+        if (c >= tgt - 10000 && c < tgt + 1000) {
+          var secLeft = Math.ceil((tgt - c) / 1000);
+          if (secLeft !== lastBeep && secLeft <= 10 && secLeft >= 0) { beep(secLeft === 0); lastBeep = secLeft; }
+        }
+      }
+    }
+    maybeFit();
+    maybeDraw(false);
+    paintFloat();
+  }
+
+  function floatAlive() {
+    return !!((pipWin && !pipWin.closed) || (popupWin && !popupWin.closed));
+  }
+  function kick() {
+    if (rafId) return;
+    var step = function () {
+      update();
+      if (!floatAlive()) rafId = requestAnimationFrame(step);
+      else rafId = 0;
+    };
+    rafId = requestAnimationFrame(step);
+  }
+  function ensureBgTimer() {
+    if (bgTimer) return;
+    bgTimer = setInterval(function () {
+      if (!videoPipOn && !floatAlive()) { clearInterval(bgTimer); bgTimer = 0; return; }
+      if (document.hidden) update();
+    }, 100);
+  }
+
+  function paintFloat() {
+    [pipWin, popupWin].forEach(function (w) {
+      if (!w || w.closed) return;
+      var d = w.document, g = function (id) { return d.getElementById(id); };
+      if (!g("fBj")) return;
+      g("fBj").innerHTML = view.bj + '<span class="frac">' + view.bjFrac + "</span>";
+      g("fCdLbl").textContent = view.cdLbl;
+      g("fCd").textContent = view.cd;
+      g("fClickLbl").textContent = view.clickLbl;
+      g("fClick").textContent = view.clickNow ? view.click + " · 现在点击！" : view.click;
+      g("fClickBox").className = "fclick" + (view.clickNow ? " now" : "");
+      g("fStatus").textContent = view.status;
+      g("fStatus").className = "fstatus " + view.statusCls;
+    });
+  }
+
+  var FLOAT_CSS = [
+    "html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);overflow:hidden}",
+    "body{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;container-type:size}",
+    ".f{height:100%;box-sizing:border-box;padding:4px 8px;display:flex;flex-direction:column;justify-content:center;gap:min(3cqh,6px)}",
+    ".fstatus{font-size:clamp(9px,min(3.6cqw,8cqh),13px);font-weight:600;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.2}",
+    ".fstatus.ok{color:var(--ok)} .fstatus.bad{color:var(--bad)}",
+    ".fl{font-size:clamp(9px,min(3.6cqw,8cqh),13px);color:var(--sub);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
+    ".mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums;font-weight:600;line-height:1.05;white-space:nowrap}",
+    ".frac{font-size:.55em;color:var(--sub)}",
+    ".frow{display:flex;align-items:baseline;gap:6px;min-width:0}",
+    "#fBj{font-size:min(15cqw,27cqh,72px)}",
+    "#fCd{font-size:min(10.5cqw,19cqh,50px)}",
+    ".fclick{border-radius:6px;padding:2px 6px;background:var(--card);display:flex;align-items:baseline;gap:6px;min-width:0}",
+    ".fclick .fl{flex:none}",
+    ".fclick.now{background:var(--accentbg)}",
+    "#fClick{font-size:min(5.6cqw,12cqh,24px);overflow:hidden;text-overflow:ellipsis}",
+    ".fclick.now #fClick{color:var(--accent)}"
+  ].join("\n");
+
+  function fillFloat(w, kind) {
+    var d = w.document;
+    d.title = "开票悬浮时钟";
+    var st = d.createElement("style");
+    st.textContent = document.querySelector("style").textContent + "\n" + FLOAT_CSS;
+    d.head.appendChild(st);
+    d.body.innerHTML = '<div class="f">' +
+      '<div class="fstatus" id="fStatus"></div>' +
+      '<div class="frow"><span class="fl">北京</span><span class="mono" id="fBj"></span></div>' +
+      '<div class="frow"><span class="fl" id="fCdLbl"></span><span class="mono" id="fCd"></span></div>' +
+      '<div class="fclick" id="fClickBox"><span class="fl" id="fClickLbl"></span><span class="mono" id="fClick"></span></div>' +
+      '</div>';
+    var loop = function () {
+      if (w.closed) return;
+      update();
+      w.requestAnimationFrame(loop);
+    };
+    w.requestAnimationFrame(loop);
+    w.addEventListener("pagehide", function () {
+      if (kind === "pip" && pipWin === w) pipWin = null;
+      if (kind === "popup" && popupWin === w) popupWin = null;
+      kick();
+    });
+    paintFloat();
+  }
+  function pipMsg(html) {
+    var m = $("pipMsg");
+    m.hidden = false;
+    m.innerHTML = html;
+  }
+  function openPopup() {
+    if (popupWin && !popupWin.closed) { popupWin.focus(); return; }
+    var w = window.open("", "ticketclockFloat", "popup=yes,width=340,height=220");
+    if (!w) { pipMsg("弹出窗口被浏览器拦截了。请允许此页面弹出窗口后再试。"); return; }
+    popupWin = w;
+    fillFloat(w, "popup");
+    ensureBgTimer();
+    pipMsg("已打开弹出小窗。它不会自动保持在最上层。这个页面请不要关闭，关掉后小窗和提示音都会停。");
+  }
+  async function openPip() {
+    if (pipWin && !pipWin.closed) { try { pipWin.focus(); } catch (e) {} return; }
+    if (!window.documentPictureInPicture || typeof window.documentPictureInPicture.requestWindow !== "function") {
+      pipMsg('这个浏览器不支持悬浮窗（需要电脑上的 Chrome 或 Edge 116 以上）。可以改用弹出小窗：<br><button type="button" id="popupBtn">打开弹出小窗</button>');
+      var b = $("popupBtn"); if (b) b.addEventListener("click", openPopup);
+      return;
+    }
+    try {
+      var w = await window.documentPictureInPicture.requestWindow({ width: 320, height: 170 });
+      pipWin = w;
+      fillFloat(w, "pip");
+      ensureBgTimer();
+      $("pipMsg").hidden = true;
+    } catch (e) {
+      pipMsg('悬浮窗打开失败（' + (e && e.message ? e.message : String(e)) + '）。可以改用弹出小窗：<br><button type="button" id="popupBtn">打开弹出小窗</button>');
+      var b2 = $("popupBtn"); if (b2) b2.addEventListener("click", openPopup);
+    }
+  }
+
+  function videoPipApiPresent() {
+    if (typeof HTMLCanvasElement === "undefined" || typeof HTMLCanvasElement.prototype.captureStream !== "function") return false;
+    var proto = window.HTMLVideoElement && HTMLVideoElement.prototype;
+    if (!proto) return false;
+    return typeof proto.webkitSetPresentationMode === "function" || typeof proto.requestPictureInPicture === "function";
+  }
+  function isInVideoPip() {
+    var v = $("pipVideo");
+    return document.pictureInPictureElement === v || v.webkitPresentationMode === "picture-in-picture";
+  }
+  function onVideoPip(on) {
+    videoPipOn = on;
+    var b = $("videoPipBtn");
+    b.textContent = on ? "关闭视频悬浮窗" : "视频悬浮窗（iPhone/安卓可试）";
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+    if (on) {
+      $("videoPipMsg").hidden = true;
+      ensureBgTimer();
+    }
+  }
+  function showVideoPipFail(e) {
+    if (isInVideoPip()) { onVideoPip(true); return; }
+    var msg = e && (e.message || e.name) ? String(e.message || e.name) : "";
+    var el = $("videoPipMsg");
+    el.hidden = false;
+    el.textContent = "视频悬浮窗没有打开" + (msg ? "（" + msg + "）" : "") + "。网页盖不住大麦，请改用安卓分屏、iPad 侧拉或分屏，或另一台设备。iPhone 请用 Safari，并在系统里允许画中画。";
+  }
+  function startPipPoll(err) {
+    var id = ++pipAttempt;
+    var t0 = Date.now();
+    (function poll() {
+      if (id !== pipAttempt) return;
+      if (isInVideoPip()) { onVideoPip(true); return; }
+      var v = $("pipVideo");
+      if (typeof v.webkitSetPresentationMode === "function" &&
+          (typeof v.webkitSupportsPresentationMode !== "function" || v.webkitSupportsPresentationMode("picture-in-picture")) &&
+          v.webkitPresentationMode !== "picture-in-picture" &&
+          Date.now() - t0 < 400) {
+        try { v.webkitSetPresentationMode("picture-in-picture"); } catch (e) {}
+      }
+      if (Date.now() - t0 > 1200) { showVideoPipFail(err); return; }
+      setTimeout(poll, 80);
+    })();
+  }
+  function enterOrToggleVideoPip() {
+    var v = $("pipVideo");
+    pipAttempt++;
+    if (isInVideoPip()) {
+      if (document.pictureInPictureElement === v && document.exitPictureInPicture) {
+        document.exitPictureInPicture().catch(function () {});
+      } else if (typeof v.webkitSetPresentationMode === "function") {
+        try { v.webkitSetPresentationMode("inline"); } catch (e) {}
+      }
+      return;
+    }
+    update();
+    drawPipCanvas();
+    try {
+      if (!pipStream) {
+        pipStream = $("pipCanvas").captureStream(20);
+        v.muted = true;
+        v.playsInline = true;
+        v.setAttribute("playsinline", "");
+        v.setAttribute("webkit-playsinline", "");
+        v.srcObject = pipStream;
+      }
+    } catch (e) { showVideoPipFail(e); return; }
+    drawPipCanvas();
+    var hasStandard = typeof v.requestPictureInPicture === "function";
+    var hasWebkit = typeof v.webkitSetPresentationMode === "function";
+    // iOS only accepts PiP inside this tap, before any await.
+    if (hasWebkit && (isIOS() || !hasStandard)) {
+      try {
+        if (typeof v.webkitSupportsPresentationMode !== "function" || v.webkitSupportsPresentationMode("picture-in-picture")) {
+          v.webkitSetPresentationMode("picture-in-picture");
+        }
+      } catch (e) {}
+    }
+    var playPromise;
+    try { playPromise = v.play(); } catch (e) { playPromise = Promise.reject(e); }
+    if (isIOS() && hasWebkit) {
+      if (playPromise && playPromise.catch) playPromise.catch(function () {});
+      startPipPoll(null);
+      ensureBgTimer();
+      return;
+    }
+    var ready = Promise.resolve(playPromise).then(function () {
+      if (v.readyState >= 1 && v.videoWidth > 0) return;
+      return new Promise(function (resolve) {
+        var n = 0;
+        var finish = function () { resolve(); };
+        v.addEventListener("loadedmetadata", finish, { once: true });
+        var tick = function () {
+          drawPipCanvas();
+          if ((v.readyState >= 1 && v.videoWidth > 0) || n++ > 30) finish();
+          else requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+        setTimeout(finish, 800);
+      });
+    });
+    ready.then(function () {
+      if (isInVideoPip()) { onVideoPip(true); return; }
+      if (!hasStandard) { startPipPoll(null); return; }
+      return v.requestPictureInPicture();
+    }).then(function () {
+      if (isInVideoPip()) onVideoPip(true);
+    }).catch(function (e) {
+      if (!isInVideoPip()) showVideoPipFail(e);
+    });
+    ensureBgTimer();
+  }
+
+  function paintWake() {
+    var btn = $("wakeBtn");
+    btn.setAttribute("aria-pressed", wakeWanted ? "true" : "false");
+    btn.textContent = wakeWanted && wakeLock ? "亮屏已开" : "保持亮屏";
+    if (!("wakeLock" in navigator)) {
+      $("wakeMsg").textContent = "这个浏览器不能保持亮屏，请在系统设置里关掉自动锁屏。";
+      return;
+    }
+    if (wakeWanted && wakeLock) $("wakeMsg").textContent = "屏幕会保持亮起。只在这个页面看得到时有效，分屏算看得到。";
+    else if (wakeWanted) $("wakeMsg").textContent = "再点一次页面，屏幕才会保持亮起。";
+    else $("wakeMsg").textContent = "";
+  }
+  async function acquireWake() {
+    if (wakeLock) return true;
+    if (!("wakeLock" in navigator)) {
+      wakeWanted = false;
+      $("wakeBtn").setAttribute("aria-pressed", "false");
+      $("wakeBtn").textContent = "保持亮屏";
+      $("wakeMsg").textContent = "这个浏览器不能保持亮屏，请在系统设置里关掉自动锁屏。";
+      saveSettings();
+      return false;
+    }
+    try {
+      wakeLock = await navigator.wakeLock.request("screen");
+      wakeLock.addEventListener("release", function () { wakeLock = null; paintWake(); });
+      paintWake();
+      return true;
+    } catch (e) {
+      $("wakeMsg").textContent = "没能保持亮屏。请在系统设置里关掉自动锁屏。";
+      return false;
+    }
+  }
+
+  function setupChrome() {
+    var mobile = isMobileDevice();
+    var docPip = !mobile && window.documentPictureInPicture && typeof window.documentPictureInPicture.requestWindow === "function";
+    $("pipBtn").hidden = !docPip;
+    if (videoPipApiPresent()) {
+      $("videoPipBtn").hidden = false;
+      $("videoPipNote").hidden = false;
+      $("videoPipFallback").hidden = true;
+    } else {
+      $("videoPipBtn").hidden = true;
+      $("videoPipNote").hidden = true;
+      $("videoPipFallback").hidden = false;
+    }
+  }
+
+  $("recal").addEventListener("click", function () { calibrate(); });
+  $("pipBtn").addEventListener("click", function () { openPip(); });
+  $("videoPipBtn").addEventListener("click", function () { enterOrToggleVideoPip(); });
+  var pipVideo = $("pipVideo");
+  pipVideo.addEventListener("enterpictureinpicture", function () { onVideoPip(true); });
+  pipVideo.addEventListener("leavepictureinpicture", function () { onVideoPip(false); });
+  pipVideo.addEventListener("webkitpresentationmodechanged", function () {
+    onVideoPip(pipVideo.webkitPresentationMode === "picture-in-picture");
+  });
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) {
+      kick();
+      if (wakeWanted) acquireWake();
+    }
+  });
+  document.addEventListener("pointerdown", function () {
+    if (wakeWanted && !wakeLock) acquireWake();
+  }, { passive: true });
+  $("manual").addEventListener("input", function () { var v = Number($("manual").value); manual = isFinite(v) ? v : 0; });
+  Array.prototype.forEach.call(document.querySelectorAll("button[data-preset]"), function (b) {
+    b.addEventListener("click", function () {
+      preset = b.getAttribute("data-preset"); lastBeep = -999;
+      setPresetUI(); saveSettings();
+    });
+  });
+  $("soundBtn").addEventListener("click", async function () {
+    try {
+      var Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) { $("soundMsg").textContent = "这个浏览器不支持提示音"; return; }
+      if (!audioCtx) audioCtx = new Ctx();
+      await audioCtx.resume();
+      beep(false);
+      soundOn = true; $("soundToggle").checked = true;
+      $("soundBtn").setAttribute("aria-pressed", "true");
+      $("soundMsg").textContent = "提示音已开启，刚才那一声是试听";
+      $("soundBtn").textContent = "再试听一次";
+    } catch (e) { $("soundMsg").textContent = "提示音开启失败"; }
+  });
+  $("soundToggle").addEventListener("change", function () {
+    if ($("soundToggle").checked && !audioCtx) {
+      $("soundToggle").checked = false;
+      $("soundMsg").textContent = "请先点「开启提示音」";
+      return;
+    }
+    soundOn = $("soundToggle").checked;
+    $("soundBtn").setAttribute("aria-pressed", soundOn ? "true" : "false");
+  });
+  $("wakeBtn").addEventListener("click", async function () {
+    if (wakeWanted && wakeLock) {
+      wakeWanted = false;
+      try { await wakeLock.release(); } catch (e) {}
+      wakeLock = null;
+      paintWake();
+      saveSettings();
+      return;
+    }
+    wakeWanted = true;
+    paintWake();
+    var ok = await acquireWake();
+    if (!ok) {
+      wakeWanted = false;
+      $("wakeBtn").setAttribute("aria-pressed", "false");
+      $("wakeBtn").textContent = "保持亮屏";
+    }
+    saveSettings();
+  });
+  ["customName", "custom", "lead"].forEach(function (id) { $(id).addEventListener("input", saveSettings); });
+  $("customTz").addEventListener("change", saveSettings);
+  window.addEventListener("resize", function () { lastFitKey = ""; maybeFit(); });
+
+  loadSettings();
+  setupChrome();
+  renderStatus();
+  calibrate();
+  kick();
+})();
+</script>
+</body>
+</html>
