@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="抢票时钟">
 <meta name="format-detection" content="telephone=no">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="对照标准时间的开票倒计时。只是时钟，不会操作大麦或其他购票 App。">
+<meta name="description" content="对照标准时间的开票倒计时。只是时钟，不操作购票 App。">
 <title>抢票时间校准器</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png" type="image/png">
@@ -146,7 +146,7 @@
   <header>
     <div class="titles">
       <h1>抢票时间校准器</h1>
-      <p class="sub">只是时钟，不会操作大麦或其他购票 App，也不碰账号。</p>
+      <p class="sub">只是时钟，不操作购票 App，不碰账号。</p>
     </div>
     <span class="pill" id="calPill">校准中…</span>
   </header>
@@ -168,7 +168,7 @@
       <div class="mono digits" id="cd" role="timer"><span class="cdh" id="cdH"></span><span id="cdBody">--:--</span><span class="frac" id="cdF">.---</span></div>
     </div>
     <div class="clickbox" id="clickbox">
-      <div class="lbl" id="clickLbl">建议点击时刻</div>
+      <div class="lbl" id="clickLbl">建议点击</div>
       <div class="mono" id="clickTime">--:--:--.---</div>
       <div id="clickState"></div>
     </div>
@@ -181,11 +181,11 @@
       <button type="button" data-preset="custom" aria-pressed="false"><span class="full">自定义 · 大麦</span><span class="compact">自定义</span></button>
     </div>
     <div class="row" id="customRow" hidden>
-      <label class="field">活动名称（可不填）<input type="text" id="customName" value="" placeholder="例如：大麦 演唱会" maxlength="80"></label>
+      <label class="field">活动名称（选填）<input type="text" id="customName" value="" placeholder="大麦演唱会" maxlength="80"></label>
       <label class="field">开票时间<input type="text" id="custom" value="2026-12-15 19:00:00" placeholder="2026-12-15 19:00:00" inputmode="numeric" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
       <label class="field">时区<select id="customTz"><option value="8" selected>北京时间（UTC+8）</option><option value="9k">韩国时间 KST（UTC+9）</option><option value="9j">日本时间 JST（UTC+9）</option></select></label>
     </div>
-    <p class="small" id="customSaved" hidden>自定义会记在这台设备上，下次打开还在。</p>
+    <p class="small" id="customSaved" hidden>自定义留在本机，下次还在。</p>
     <div class="row field-lead">
       <label class="field">提前量（秒）<input type="number" id="lead" value="0.3" step="0.05" min="0" inputmode="decimal"></label>
     </div>
@@ -193,36 +193,36 @@
       <button type="button" class="primary" id="soundBtn">开启提示音</button>
       <button type="button" id="wakeBtn" aria-pressed="false">保持亮屏</button>
       <button type="button" id="recal">重新校准</button>
-      <button type="button" id="videoPipBtn" hidden>视频悬浮窗（iPhone/安卓可试）</button>
+      <button type="button" id="videoPipBtn" hidden>视频悬浮窗（可试）</button>
       <button type="button" id="pipBtn" class="primary" hidden>悬浮窗</button>
     </div>
     <label class="switch" for="soundToggle"><input type="checkbox" id="soundToggle"> 提示音</label>
-    <p class="tiny" id="silentNote">iPhone 侧边静音开关打开时听不到提示音，请拨到响铃。开票前 10 秒每秒一声，开票时刻一声长音。浏览器要先点「开启提示音」才允许出声。</p>
+    <p class="tiny" id="silentNote">iPhone 静音开关打开时无提示音，请拨到响铃。须先点「开启提示音」。开票前 10 秒每秒一声，到点一声长音。</p>
     <p class="small" id="soundMsg"></p>
     <p class="small" id="wakeMsg"></p>
-    <p class="small" id="videoPipNote" hidden>浮窗里只显示开票倒计时。提示音仍从本页播放。切到大麦后，手机可能会把这个网页变慢或暂停，数字和提示音可能不准。</p>
-    <p class="note" id="videoPipFallback" hidden>这个浏览器不能开视频悬浮窗。请用安卓分屏、iPad 侧拉或分屏，或另一台设备看这个时钟。</p>
+    <p class="small" id="videoPipNote" hidden>只显示开票倒计时，提示音仍从本页出。切换 App 后，系统可能把页面变慢或暂停。</p>
+    <p class="note" id="videoPipFallback" hidden>这个浏览器不能开视频悬浮窗。</p>
     <p class="small" id="videoPipMsg" hidden></p>
     <div class="note" id="pipMsg" hidden></div>
     <p class="note" id="calDetail"></p>
-    <p class="note serverNote">Ticketlink 服务器时钟：12/14 14:45（北京时间）实测，与标准时间相差在 −144 ms 到 +129 ms 之间，估计接近 0 ms，所以这里直接用标准时间，没有另加修正。</p>
+    <p class="note serverNote">Ticketlink 服务器钟：12/14 14:45（北京时间）实测相差 −144～+129 ms，约 0 ms，所以直接用标准时间，不加修正。</p>
     <details class="manual" style="margin-top:8px">
       <summary>手动修正（可选）</summary>
       <div class="row">
-        <label class="field">在自动校准基础上再加（毫秒，正数 = 往后调）<input type="number" id="manual" value="0" step="10" inputmode="numeric"></label>
+        <label class="field">在自动校准上加（毫秒，正数 = 往后）<input type="number" id="manual" value="0" step="10" inputmode="numeric"></label>
       </div>
-      <p class="small">如果用别的对照发现仍有偏差，可以在这里微调。</p>
+      <p class="small">仍有偏差时可在此微调。</p>
     </details>
   </section>
 
   <details class="usage card" id="usage">
-    <summary>手机上怎么用（大麦等 App）</summary>
+    <summary>使用说明</summary>
     <div class="usage-body">
       <ol>
-        <li>这个网页不能自己浮在大麦 App 上面。可靠的办法：安卓在最近任务里把本页和大麦分成上下或左右；iPad 用侧拉或分屏；也可以把本页开在另一台手机或电脑上，对着看。</li>
-        <li>如果看得到「视频悬浮窗（iPhone/安卓可试）」，可以点一下试试。浮窗里只显示开票倒计时，提示音仍从本页播放。切到大麦之后，系统可能会让网页变慢甚至暂停，倒计时和提示音都可能不准或停下。打不开就用上面的分屏或第二台设备。没有这个按钮，说明当前浏览器不支持。</li>
-        <li>打开后会自动校准，等到「校准成功」再用。可以用浏览器的「添加到主屏幕」。倒计时时打开「保持亮屏」，避免息屏。保持亮屏只在这个页面还看得到的时候有效，分屏算看得到。</li>
-        <li>大麦开票请点「自定义」，填活动名称和开票时间，时区用北京时间。本页对齐的是标准时间，不能代表大麦服务器自己的钟。</li>
+        <li>网页不能浮在大麦上。可用安卓分屏、iPad 侧拉或分屏，或另一台设备。</li>
+        <li>「视频悬浮窗」可以试。没有按钮就是不支持。</li>
+        <li>会自动校准，看到「校准成功」再用。可添加到主屏幕。「保持亮屏」只在本页可见时有效（分屏也算）。</li>
+        <li>大麦用「自定义」填开票时间，时区选北京时间。本页对齐标准时间，不是大麦的服务器钟。</li>
       </ol>
     </div>
   </details>
@@ -230,11 +230,11 @@
   <details class="tips card">
     <summary>抢票小提示</summary>
     <ul>
-      <li>用电脑 Chrome，提前 15 分钟登录 Ticketlink Global，停在购票页。</li>
-      <li>进了排队别刷新，刷新会掉到队尾。</li>
-      <li>提前定好座位区域和两个备选，看到能买的先点下。</li>
-      <li>验证码看清再输；付款方式和境外支付提前确认好。</li>
-      <li>同一个账号别在多台设备上同时排队。</li>
+      <li>电脑用 Chrome，提前 15 分钟登录 Ticketlink Global，停在购票页。</li>
+      <li>排队后别刷新，否则掉到队尾。</li>
+      <li>先定好区域和两个备选，有票先点。</li>
+      <li>验证码看清再输；付款和境外支付提前确认。</li>
+      <li>同一账号别在多台设备同时排队。</li>
     </ul>
     <p><a href="https://www.ticketlink.co.kr/global/en/product/67584" target="_blank" rel="noopener">Ticketlink Global 购票页</a></p>
   </details>
@@ -270,7 +270,7 @@
   var shortUi = window.matchMedia("(max-width: 520px), (max-height: 430px)");
   var view = {
     bj: "--:--:--", bjFrac: ".---", cdLbl: "距开票还有", cd: "--:--.---",
-    clickLbl: "建议点击时刻", click: "--:--:--.---", clickState: "", clickNow: false,
+    clickLbl: "建议点击", click: "--:--:--.---", clickState: "", clickNow: false,
     status: "校准中…", statusCls: "", name: ""
   };
 
@@ -388,7 +388,7 @@
         bounds.push(rows[i].ts * 1000 - (rows[i].mid + rows[i - 1].mid) / 2);
       }
     }
-    if (bounds.length < 2) throw new Error("没有捕捉到足够的整秒跳变");
+    if (bounds.length < 2) throw new Error("整秒跳变太少");
     var off = median(bounds);
     var gaps = [];
     for (var j = 1; j < rows.length; j++) gaps.push(rows[j].mid - rows[j - 1].mid);
@@ -407,7 +407,7 @@
         var j = await res.json();
         var p1 = performance.now();
         var server = Date.parse(String(j.dateTime).replace(/(\.\d{3})\d*$/, "$1") + "Z");
-        if (!isFinite(server)) throw new Error("时间解析失败");
+        if (!isFinite(server)) throw new Error("解析失败");
         var rtt = p1 - p0;
         ok.push({ offset: server + rtt / 2 - (t0 + rtt), rtt: rtt });
       } catch (e) { lastErr = e && e.message ? e.message : String(e); }
@@ -442,21 +442,21 @@
   function renderStatus() {
     var pill = $("calPill"), d = $("calDetail");
     pill.className = "pill";
-    if (cal.state === "running") { pill.textContent = "校准中…"; d.textContent = "正在对照标准时间，大约需要 5 秒。"; }
+    if (cal.state === "running") { pill.textContent = "校准中…"; d.textContent = "正在对照标准时间，约 5 秒。"; }
     else if (cal.state === "ok") {
       pill.textContent = "校准成功"; pill.classList.add("ok");
       var o = cal.offset;
-      d.textContent = "时间源 " + cal.source + "：本机时钟" + (o > 0.5 ? "慢了 " : o < -0.5 ? "快了 " : "偏差 ") + Math.abs(Math.round(o)) + " ms（修正 " + signed(o) + "），精度约 ±" + Math.round(cal.acc) + " ms。" +
-        (cal.source === "Cloudflare" ? "采样 " + cal.samples + " 次，捕捉到 " + cal.boundaries + " 次整秒跳变，最快往返 " + Math.round(cal.rtt) + " ms。" : "成功采样 " + cal.samples + "/6 次，最快往返 " + Math.round(cal.rtt) + " ms。") +
-        "校准时刻 " + parts(cal.at, 8).time + "（北京时间）。";
+      d.textContent = "时间源 " + cal.source + "：本机" + (o > 0.5 ? "慢 " : o < -0.5 ? "快 " : "偏差 ") + Math.abs(Math.round(o)) + " ms，修正 " + signed(o) + "，±" + Math.round(cal.acc) + " ms。" +
+        (cal.source === "Cloudflare" ? "采样 " + cal.samples + " 次，整秒跳变 " + cal.boundaries + " 次，最快往返 " + Math.round(cal.rtt) + " ms。" : "采样 " + cal.samples + "/6，最快往返 " + Math.round(cal.rtt) + " ms。") +
+        "校准于 " + parts(cal.at, 8).time + "（北京）。";
     } else {
-      pill.textContent = "校准失败 · 显示的是未校准的本机时间"; pill.classList.add("bad");
-      d.textContent = "没能连上时间源（" + cal.reason + "）。请检查网络后点「重新校准」。";
+      pill.textContent = "校准失败 · 未校准本机时间"; pill.classList.add("bad");
+      d.textContent = "连不上时间源（" + cal.reason + "）。检查网络后点「重新校准」。";
     }
     $("recal").disabled = cal.state === "running";
     if (cal.state === "running") { view.status = "校准中…"; view.statusCls = ""; }
     else if (cal.state === "ok") { view.status = "校准成功 · " + cal.source + " · ±" + Math.round(cal.acc) + " ms"; view.statusCls = "ok"; }
-    else { view.status = "校准失败 · 未校准的本机时间"; view.statusCls = "bad"; }
+    else { view.status = "校准失败 · 未校准本机时间"; view.statusCls = "bad"; }
   }
 
   function beep(finalTone) {
@@ -561,7 +561,7 @@
     view.name = name;
     var tgt = target();
     if (tgt === null || !isFinite(tgt)) {
-      $("cdLbl").textContent = "时间写成 2026-12-15 19:00:00";
+      $("cdLbl").textContent = "格式：2026-12-15 19:00:00";
       $("cdH").textContent = "";
       $("cdBody").textContent = "--:--";
       $("cdF").textContent = ".---";
@@ -581,7 +581,7 @@
       var lead = Number($("lead").value); if (!isFinite(lead) || lead < 0) lead = 0.3;
       var clickAt = tgt - lead * 1000, toClick = clickAt - c;
       var cb = parts(clickAt, 8), ck = parts(clickAt, 9);
-      $("clickLbl").textContent = "建议点击时刻（开票前 " + lead + " 秒）";
+      $("clickLbl").textContent = "建议点击（提前 " + lead + " 秒）";
       view.cdLbl = remain >= 0 ? "距开票还有" : "开票已过";
       view.cd = dur.full;
       view.clickLbl = "建议点击（提前 " + lead + " 秒）";
@@ -591,7 +591,7 @@
       var box = $("clickbox");
       if (toClick > 0) {
         var leftTxt = toClick > 60000 ? splitDur(toClick).full.replace(/\.\d{3}$/, "") : ((toClick / 1000).toFixed(3) + " 秒");
-        $("clickState").textContent = "距建议点击还有 " + leftTxt;
+        $("clickState").textContent = "还有 " + leftTxt;
         box.classList.remove("now");
         view.clickState = "还有 " + leftTxt;
         view.clickNow = false;
@@ -707,16 +707,16 @@
   function openPopup() {
     if (popupWin && !popupWin.closed) { popupWin.focus(); return; }
     var w = window.open("", "ticketclockFloat", "popup=yes,width=340,height=220");
-    if (!w) { pipMsg("弹出窗口被浏览器拦截了。请允许此页面弹出窗口后再试。"); return; }
+    if (!w) { pipMsg("弹窗被拦截，请允许后再试。"); return; }
     popupWin = w;
     fillFloat(w, "popup");
     ensureBgTimer();
-    pipMsg("已打开弹出小窗。它不会自动保持在最上层。这个页面请不要关闭，关掉后小窗和提示音都会停。");
+    pipMsg("小窗已开，不会自动置顶。别关本页，否则小窗和提示音会停。");
   }
   async function openPip() {
     if (pipWin && !pipWin.closed) { try { pipWin.focus(); } catch (e) {} return; }
     if (!window.documentPictureInPicture || typeof window.documentPictureInPicture.requestWindow !== "function") {
-      pipMsg('这个浏览器不支持悬浮窗（需要电脑上的 Chrome 或 Edge 116 以上）。可以改用弹出小窗：<br><button type="button" id="popupBtn">打开弹出小窗</button>');
+      pipMsg('不支持悬浮窗（需电脑 Chrome 或 Edge 116+）。可改用小窗：<br><button type="button" id="popupBtn">打开小窗</button>');
       var b = $("popupBtn"); if (b) b.addEventListener("click", openPopup);
       return;
     }
@@ -727,7 +727,7 @@
       ensureBgTimer();
       $("pipMsg").hidden = true;
     } catch (e) {
-      pipMsg('悬浮窗打开失败（' + (e && e.message ? e.message : String(e)) + '）。可以改用弹出小窗：<br><button type="button" id="popupBtn">打开弹出小窗</button>');
+      pipMsg('悬浮窗没打开（' + (e && e.message ? e.message : String(e)) + '）。可改用小窗：<br><button type="button" id="popupBtn">打开小窗</button>');
       var b2 = $("popupBtn"); if (b2) b2.addEventListener("click", openPopup);
     }
   }
@@ -745,7 +745,7 @@
   function onVideoPip(on) {
     videoPipOn = on;
     var b = $("videoPipBtn");
-    b.textContent = on ? "关闭视频悬浮窗" : "视频悬浮窗（iPhone/安卓可试）";
+    b.textContent = on ? "关闭视频悬浮窗" : "视频悬浮窗（可试）";
     b.setAttribute("aria-pressed", on ? "true" : "false");
     if (on) {
       $("videoPipMsg").hidden = true;
@@ -757,7 +757,7 @@
     var msg = e && (e.message || e.name) ? String(e.message || e.name) : "";
     var el = $("videoPipMsg");
     el.hidden = false;
-    el.textContent = "视频悬浮窗没有打开" + (msg ? "（" + msg + "）" : "") + "。网页盖不住大麦，请改用安卓分屏、iPad 侧拉或分屏，或另一台设备。iPhone 请用 Safari，并在系统里允许画中画。";
+    el.textContent = "视频悬浮窗没打开" + (msg ? "（" + msg + "）" : "") + "。盖不住大麦，请用分屏或另一台设备。iPhone 用 Safari 并允许画中画。";
   }
   function startPipPoll(err) {
     var id = ++pipAttempt;
@@ -850,11 +850,11 @@
     btn.setAttribute("aria-pressed", wakeWanted ? "true" : "false");
     btn.textContent = wakeWanted && wakeLock ? "亮屏已开" : "保持亮屏";
     if (!("wakeLock" in navigator)) {
-      $("wakeMsg").textContent = "这个浏览器不能保持亮屏，请在系统设置里关掉自动锁屏。";
+      $("wakeMsg").textContent = "不能保持亮屏，请在系统里关自动锁屏。";
       return;
     }
-    if (wakeWanted && wakeLock) $("wakeMsg").textContent = "屏幕会保持亮起。只在这个页面看得到时有效，分屏算看得到。";
-    else if (wakeWanted) $("wakeMsg").textContent = "再点一次页面，屏幕才会保持亮起。";
+    if (wakeWanted && wakeLock) $("wakeMsg").textContent = "屏幕保持亮起。";
+    else if (wakeWanted) $("wakeMsg").textContent = "再点一次页面才会亮屏。";
     else $("wakeMsg").textContent = "";
   }
   async function acquireWake() {
@@ -863,7 +863,7 @@
       wakeWanted = false;
       $("wakeBtn").setAttribute("aria-pressed", "false");
       $("wakeBtn").textContent = "保持亮屏";
-      $("wakeMsg").textContent = "这个浏览器不能保持亮屏，请在系统设置里关掉自动锁屏。";
+      $("wakeMsg").textContent = "不能保持亮屏，请在系统里关自动锁屏。";
       saveSettings();
       return false;
     }
@@ -873,7 +873,7 @@
       paintWake();
       return true;
     } catch (e) {
-      $("wakeMsg").textContent = "没能保持亮屏。请在系统设置里关掉自动锁屏。";
+      $("wakeMsg").textContent = "没能保持亮屏，请在系统里关自动锁屏。";
       return false;
     }
   }
@@ -921,13 +921,13 @@
   $("soundBtn").addEventListener("click", async function () {
     try {
       var Ctx = window.AudioContext || window.webkitAudioContext;
-      if (!Ctx) { $("soundMsg").textContent = "这个浏览器不支持提示音"; return; }
+      if (!Ctx) { $("soundMsg").textContent = "不支持提示音"; return; }
       if (!audioCtx) audioCtx = new Ctx();
       await audioCtx.resume();
       beep(false);
       soundOn = true; $("soundToggle").checked = true;
       $("soundBtn").setAttribute("aria-pressed", "true");
-      $("soundMsg").textContent = "提示音已开启，刚才那一声是试听";
+      $("soundMsg").textContent = "提示音已开，刚才是试听";
       $("soundBtn").textContent = "再试听一次";
     } catch (e) { $("soundMsg").textContent = "提示音开启失败"; }
   });
