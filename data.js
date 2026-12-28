@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-12T04:06:17.049Z",
+  "checkedAt": "2026-12-28T04:06:19.752Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中💚 #金在中# 261212 AVIE × KIM JAEJOONG 粉丝签名会 & 1:1 自拍活动 🚨报名",
-      "latestTime": "20分钟前",
-      "updatedAt": "2026-12-12T04:05:40.930Z"
+      "latest": "金在中 💚 261228 #金在中# ins story①更新： 愿您在岁末收获温暖，并与他人分享满满的爱。 感谢救世",
+      "latestTime": "11分钟前",
+      "updatedAt": "2026-12-28T04:05:41.291Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "📢[#公告#][#Notice#] 2027 KIM JAE JOONG J-Party Asia Tour Conc",
-      "latestTime": "12-10 13:00",
-      "updatedAt": "2026-12-12T04:05:51.948Z"
+      "latest": "🎥[#在中来啦#] 来电话啦📞💚 @金在中_Official 金在中 #KIMJAEJOONG# #金在中# iN",
+      "latestTime": "12-26 22:55",
+      "updatedAt": "2026-12-28T04:05:52.142Z"
     },
     {
       "id": "jj_chaohua",
@@ -56,10 +56,10 @@ window.YT_DATA = {
       "name": "金在中 本人 · B站",
       "url": "https://space.bilibili.com/693071922",
       "status": "ok",
-      "hasNew": false,
-      "latest": "00:34 【金在中】LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR ",
-      "latestTime": "12月8日 · 投稿了视频",
-      "updatedAt": "2026-12-08T04:05:46.987Z"
+      "hasNew": true,
+      "latest": "00:20 【金在中】全名是在中欧巴 哈哈 #金在中 #KIMJAEJOONG Copyrights 2026 ⓒ iN",
+      "latestTime": "12月18日 · 投稿了视频",
+      "updatedAt": "2026-12-28T04:05:58.062Z"
     },
     {
       "id": "dreamyroad_bili",
@@ -67,19 +67,19 @@ window.YT_DATA = {
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
       "hasNew": true,
-      "latest": "03:44 【金在中】【梦路饭拍】[4K] 261206 金在中直拍 - Empty｜JX CORE 演唱会（横滨场） ",
-      "latestTime": "2天前 · 投稿了视频",
-      "updatedAt": "2026-12-12T04:06:00.853Z"
+      "latest": "Babies们久等啦！！ 新日综中字已更新！～ 金在中_DreamyRoad 投稿了视频 01:14:19 【金在中】【",
+      "latestTime": "12小时前",
+      "updatedAt": "2026-12-28T04:06:02.598Z"
     },
     {
       "id": "jj_instagram",
       "name": "金在中 · Instagram",
       "url": "https://www.instagram.com/jj_1986_jj",
       "status": "ok",
-      "hasNew": false,
-      "latest": "最新帖 DgxY8b5RDpF",
+      "hasNew": true,
+      "latest": "最新帖 DheaiN_n2Jo",
       "latestTime": null,
-      "updatedAt": "2026-12-11T04:06:10.000Z"
+      "updatedAt": "2026-12-28T04:06:09.550Z"
     },
     {
       "id": "jj_weverse",
@@ -96,10 +96,10 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": false,
-      "latest": "2026.12.09TOPICS 『JAEJOONG TUESDAY PARTY with JAEFANS 2026』映",
+      "hasNew": true,
+      "latest": "2026.12.28EVENT 『JAEJOONG WEDNESDAY PARTY with JAEFANS 2027』",
       "latestTime": null,
-      "updatedAt": "2026-12-09T10:06:03.149Z"
+      "updatedAt": "2026-12-28T04:06:15.191Z"
     }
   ]
 };
