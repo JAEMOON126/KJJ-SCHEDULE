@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-28T04:06:19.752Z",
+  "checkedAt": "2026-12-28T10:06:15.626Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 💚 261228 #金在中# ins story①更新： 愿您在岁末收获温暖，并与他人分享满满的爱。 感谢救世",
-      "latestTime": "11分钟前",
-      "updatedAt": "2026-12-28T04:05:41.291Z"
+      "latest": "金在中澳门场官宣 @iNKODEofficial: 📢[#公告#][#Notice#] 2027 KIM JAE JO",
+      "latestTime": "5分钟前",
+      "updatedAt": "2026-12-28T10:05:39.097Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "🎥[#在中来啦#] 来电话啦📞💚 @金在中_Official 金在中 #KIMJAEJOONG# #金在中# iN",
-      "latestTime": "12-26 22:55",
-      "updatedAt": "2026-12-28T04:05:52.142Z"
+      "latest": "📢[#公告#][#Notice#] 2027 KIM JAE JOONG J-Party Asia Tour Conc",
+      "latestTime": "5分钟前",
+      "updatedAt": "2026-12-28T10:05:50.130Z"
     },
     {
       "id": "jj_chaohua",
@@ -56,7 +56,7 @@ window.YT_DATA = {
       "name": "金在中 本人 · B站",
       "url": "https://space.bilibili.com/693071922",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "00:20 【金在中】全名是在中欧巴 哈哈 #金在中 #KIMJAEJOONG Copyrights 2026 ⓒ iN",
       "latestTime": "12月18日 · 投稿了视频",
       "updatedAt": "2026-12-28T04:05:58.062Z"
@@ -66,9 +66,9 @@ window.YT_DATA = {
       "name": "梦露 DreamyRoad · B站",
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "Babies们久等啦！！ 新日综中字已更新！～ 金在中_DreamyRoad 投稿了视频 01:14:19 【金在中】【",
-      "latestTime": "12小时前",
+      "latestTime": "18小时前",
       "updatedAt": "2026-12-28T04:06:02.598Z"
     },
     {
@@ -76,7 +76,7 @@ window.YT_DATA = {
       "name": "金在中 · Instagram",
       "url": "https://www.instagram.com/jj_1986_jj",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "最新帖 DheaiN_n2Jo",
       "latestTime": null,
       "updatedAt": "2026-12-28T04:06:09.550Z"
@@ -96,7 +96,7 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "2026.12.28EVENT 『JAEJOONG WEDNESDAY PARTY with JAEFANS 2027』",
       "latestTime": null,
       "updatedAt": "2026-12-28T04:06:15.191Z"
