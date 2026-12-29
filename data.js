@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-29T04:06:18.692Z",
+  "checkedAt": "2026-12-29T10:06:18.437Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中J-PARTY 预告片 @iNKODEofficial: 📢[#公告#][#Notice#] 2027 KIM ",
-      "latestTime": "1小时前",
-      "updatedAt": "2026-12-29T04:05:41.788Z"
+      "latest": "金在中 @iNKODEofficial: LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL ",
+      "latestTime": "45分钟前",
+      "updatedAt": "2026-12-29T10:05:40.660Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "📢[#公告#][#Notice#] 2027 KIM JAE JOONG J-Party Asia Tour Conc",
+      "latest": "LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –」 2",
       "latestTime": "1小时前",
-      "updatedAt": "2026-12-29T04:05:52.789Z"
+      "updatedAt": "2026-12-29T10:05:51.586Z"
     },
     {
       "id": "jj_chaohua",
@@ -56,9 +56,9 @@ window.YT_DATA = {
       "name": "金在中 本人 · B站",
       "url": "https://space.bilibili.com/693071922",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "00:25 【金在中】2027 KIM JAE JOONG J-Party Asia Tour Concert \"RE:",
-      "latestTime": "1小时前 · 投稿了视频",
+      "latestTime": "7小时前 · 投稿了视频",
       "updatedAt": "2026-12-29T04:05:57.885Z"
     },
     {
@@ -66,9 +66,9 @@ window.YT_DATA = {
       "name": "梦露 DreamyRoad · B站",
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "澳门见！查看图片 金在中_Official 投稿了视频 00:25 【金在中】2027 KIM JAE JOONG J-",
-      "latestTime": "1小时前",
+      "latestTime": "7小时前",
       "updatedAt": "2026-12-29T04:06:01.890Z"
     },
     {
