@@ -917,5 +917,31 @@
         "label": "JAEFANS 公告"
       }
     ]
+  },
+  {
+    "date": "2027-03-13",
+    "type": "concert",
+    "title": "J-Party Asia Tour 「RE:AL」 · 澳门",
+    "region": "中国",
+    "note": "澳门百老汇 · 百老汇舞台 · 18:00 GMT+8。票价 MOP/HKD 1,799 / 1,299 / 799。公开售票 2026-12-30（三）12:00 北京时间起，渠道：银河票务、大麦、Trip、携程。主办：万星国际娱乐。",
+    "venue": "百老汇舞台，澳门百老汇",
+    "start": "18:00",
+    "tz": "Asia/Macau",
+    "tzLabel": "GMT+8",
+    "source": "https://x.com/inkodeofficial/status/2137488732177760709",
+    "sources": [
+      {
+        "url": "https://x.com/inkodeofficial/status/2137488732177760709",
+        "label": "iNKODE 官宣"
+      },
+      {
+        "url": "https://weverse.io/kimjaejoong/notice/42155",
+        "label": "Weverse 公告"
+      },
+      {
+        "url": "https://x.com/Wanxing_ent/status/2137491209379852644",
+        "label": "万星国际娱乐"
+      }
+    ]
   }
 ]
