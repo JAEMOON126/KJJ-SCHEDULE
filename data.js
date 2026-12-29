@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-28T10:06:15.626Z",
+  "checkedAt": "2026-12-29T04:06:18.692Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中澳门场官宣 @iNKODEofficial: 📢[#公告#][#Notice#] 2027 KIM JAE JO",
-      "latestTime": "5分钟前",
-      "updatedAt": "2026-12-28T10:05:39.097Z"
+      "latest": "金在中J-PARTY 预告片 @iNKODEofficial: 📢[#公告#][#Notice#] 2027 KIM ",
+      "latestTime": "1小时前",
+      "updatedAt": "2026-12-29T04:05:41.788Z"
     },
     {
       "id": "yinfu_weibo",
@@ -38,8 +38,8 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": true,
       "latest": "📢[#公告#][#Notice#] 2027 KIM JAE JOONG J-Party Asia Tour Conc",
-      "latestTime": "5分钟前",
-      "updatedAt": "2026-12-28T10:05:50.130Z"
+      "latestTime": "1小时前",
+      "updatedAt": "2026-12-29T04:05:52.789Z"
     },
     {
       "id": "jj_chaohua",
@@ -56,20 +56,20 @@ window.YT_DATA = {
       "name": "金在中 本人 · B站",
       "url": "https://space.bilibili.com/693071922",
       "status": "ok",
-      "hasNew": false,
-      "latest": "00:20 【金在中】全名是在中欧巴 哈哈 #金在中 #KIMJAEJOONG Copyrights 2026 ⓒ iN",
-      "latestTime": "12月18日 · 投稿了视频",
-      "updatedAt": "2026-12-28T04:05:58.062Z"
+      "hasNew": true,
+      "latest": "00:25 【金在中】2027 KIM JAE JOONG J-Party Asia Tour Concert \"RE:",
+      "latestTime": "1小时前 · 投稿了视频",
+      "updatedAt": "2026-12-29T04:05:57.885Z"
     },
     {
       "id": "dreamyroad_bili",
       "name": "梦露 DreamyRoad · B站",
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
-      "hasNew": false,
-      "latest": "Babies们久等啦！！ 新日综中字已更新！～ 金在中_DreamyRoad 投稿了视频 01:14:19 【金在中】【",
-      "latestTime": "18小时前",
-      "updatedAt": "2026-12-28T04:06:02.598Z"
+      "hasNew": true,
+      "latest": "澳门见！查看图片 金在中_Official 投稿了视频 00:25 【金在中】2027 KIM JAE JOONG J-",
+      "latestTime": "1小时前",
+      "updatedAt": "2026-12-29T04:06:01.890Z"
     },
     {
       "id": "jj_instagram",
