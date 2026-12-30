@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-29T10:06:18.437Z",
+  "checkedAt": "2026-12-30T04:06:16.219Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 @iNKODEofficial: LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL ",
-      "latestTime": "45分钟前",
-      "updatedAt": "2026-12-29T10:05:40.660Z"
+      "latest": "金在中 💚#金在中# 261230 iNKODE JAPAN Official X更新： [JAEFANS] “FRO",
+      "latestTime": "1分钟前",
+      "updatedAt": "2026-12-30T04:05:39.055Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –」 2",
-      "latestTime": "1小时前",
-      "updatedAt": "2026-12-29T10:05:51.586Z"
+      "latest": "📢[#公告#][#Notice#] 2027 KIM JAE JOONG J-Party Asia Tour Conc",
+      "latestTime": "12-29 11:00",
+      "updatedAt": "2026-12-30T04:05:50.057Z"
     },
     {
       "id": "jj_chaohua",
@@ -58,7 +58,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "00:25 【金在中】2027 KIM JAE JOONG J-Party Asia Tour Concert \"RE:",
-      "latestTime": "7小时前 · 投稿了视频",
+      "latestTime": "昨天 11:00 · 投稿了视频",
       "updatedAt": "2026-12-29T04:05:57.885Z"
     },
     {
@@ -68,7 +68,7 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": false,
       "latest": "澳门见！查看图片 金在中_Official 投稿了视频 00:25 【金在中】2027 KIM JAE JOONG J-",
-      "latestTime": "7小时前",
+      "latestTime": "昨天 11:01",
       "updatedAt": "2026-12-29T04:06:01.890Z"
     },
     {
