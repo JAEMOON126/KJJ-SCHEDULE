@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-30T04:06:16.219Z",
+  "checkedAt": "2026-12-30T10:06:19.129Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 💚#金在中# 261230 iNKODE JAPAN Official X更新： [JAEFANS] “FRO",
-      "latestTime": "1分钟前",
-      "updatedAt": "2026-12-30T04:05:39.055Z"
+      "latest": "金在中 2024年FLOWER GARDEN亚巡首尔场大电影蓝光碟BOX一起珍藏重温花园演唱会的感动 视频对话及字幕翻译",
+      "latestTime": "21分钟前",
+      "updatedAt": "2026-12-30T10:05:41.211Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "📢[#公告#][#Notice#] 2027 KIM JAE JOONG J-Party Asia Tour Conc",
-      "latestTime": "12-29 11:00",
-      "updatedAt": "2026-12-30T04:05:50.057Z"
+      "latest": "【KIM JAE JOONG 20th Anniversary】 OFFICIAL MEMORIAL BOX 「今后，也",
+      "latestTime": "1小时前",
+      "updatedAt": "2026-12-30T10:05:52.296Z"
     },
     {
       "id": "jj_chaohua",
@@ -56,10 +56,10 @@ window.YT_DATA = {
       "name": "金在中 本人 · B站",
       "url": "https://space.bilibili.com/693071922",
       "status": "ok",
-      "hasNew": false,
-      "latest": "00:25 【金在中】2027 KIM JAE JOONG J-Party Asia Tour Concert \"RE:",
-      "latestTime": "昨天 11:00 · 投稿了视频",
-      "updatedAt": "2026-12-29T04:05:57.885Z"
+      "hasNew": true,
+      "latest": "00:30 【金在中】KIM JAE JOONG 20th Anniversary OFFICIAL MEMORIAL ",
+      "latestTime": "1小时前 · 投稿了视频",
+      "updatedAt": "2026-12-30T10:05:57.329Z"
     },
     {
       "id": "dreamyroad_bili",
