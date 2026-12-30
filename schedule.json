@@ -633,6 +633,29 @@
     ]
   },
   {
+    "date": "2026-12-19",
+    "type": "rerun",
+    "title": "CS衛星劇場「2025 JAEJOONG JAPAN ARENA TOUR “RE:VERIE”」",
+    "region": "日本",
+    "note": "18:00–21:00 JST（北京时间 17:00–20:00）。播出 2025年11月24日 ぴあアリーナMM 公演。",
+    "venue": "CS衛星劇場",
+    "start": "18:00",
+    "end": "21:00",
+    "tz": "Asia/Tokyo",
+    "tzLabel": "JST",
+    "source": "https://www.eigeki.com/program/42089",
+    "sources": [
+      {
+        "url": "https://www.eigeki.com/program/42089",
+        "label": "衛星劇場 节目页"
+      },
+      {
+        "url": "https://www.eigeki.com/lineup/daily/20261219",
+        "label": "衛星劇場 12/19 节目表"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "type": "event",
     "title": "金在中 Moments_VR 特展（出道 22 周年特别呈现；含常规场及香氛体验场）",
@@ -666,6 +689,58 @@
     "source": "https://www.eigeki.com/program/45385"
   },
   {
+    "date": "2026-12-20",
+    "type": "broadcast",
+    "title": "라이브서울「기적의 오디션 4」金在中出演",
+    "region": "韩国",
+    "note": "与 Nicole 一同出演，担任发育障碍艺术家选拔节目「기적의 오디션 4」导师。14:00 KST（北京时间 13:00）。라이브서울 · 首尔市 YouTube 直播。",
+    "venue": "라이브서울 / 首尔市 YouTube",
+    "start": "14:00",
+    "tz": "Asia/Seoul",
+    "tzLabel": "KST",
+    "source": "https://x.com/inkodeofficial/status/2134518355948347446",
+    "sources": [
+      {
+        "url": "https://x.com/inkodeofficial/status/2134518355948347446",
+        "label": "iNKODE 官方"
+      },
+      {
+        "url": "https://www.youtube.com/live/qMIUKuAKr_Y",
+        "label": "直播回放"
+      },
+      {
+        "url": "https://tv.seoul.go.kr/onair/live.do",
+        "label": "라이브서울"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "type": "broadcast",
+    "title": "YouTube Live「재중이와 함께하는 23번째 겨울❄️」",
+    "region": "韩国",
+    "note": "圣诞夜直播，庆祝出道 23 周年。16:00 KST（北京时间 15:00）。KIM JAE JOONG Official YouTube。",
+    "venue": "KIM JAE JOONG Official YouTube",
+    "start": "16:00",
+    "tz": "Asia/Seoul",
+    "tzLabel": "KST",
+    "source": "https://x.com/inkodeofficial/status/2135208725858381992",
+    "sources": [
+      {
+        "url": "https://x.com/inkodeofficial/status/2135208725858381992",
+        "label": "iNKODE 官方预告"
+      },
+      {
+        "url": "https://x.com/inkodeofficial/status/2135989145940156864",
+        "label": "iNKODE 当日提醒"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Kjd9my4Zb6A",
+        "label": "直播回放"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "type": "rerun",
     "title": "《THE WAVE》日本圣诞夜再配信",
@@ -687,6 +762,32 @@
       {
         "url": "https://sheeta.jp/live-stream/live/sm8miKhg9ZqyVv5JyCrV34zu",
         "label": "观看页"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "type": "broadcast",
+    "title": "KBS2「2026 KBS 演艺大赏」金在中出席",
+    "region": "韩国",
+    "note": "签名墙 19:30 KST（北京时间 18:30）· 正式播出 21:20 KST（北京时间 20:20）。以「新商品上市 便利餐厅（편스토랑）」获人气奖。当日为出道 23 周年。",
+    "venue": "KBS2",
+    "start": "21:20",
+    "tz": "Asia/Seoul",
+    "tzLabel": "KST",
+    "source": "https://x.com/inkodeofficial/status/2136763978315374817",
+    "sources": [
+      {
+        "url": "https://x.com/inkodeofficial/status/2136763978315374817",
+        "label": "iNKODE 官方"
+      },
+      {
+        "url": "https://x.com/inkodeofficial/status/2137065895856156791",
+        "label": "人气奖报道"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=wERezlj0XCo",
+        "label": "KBS 获奖片段"
       }
     ]
   },
