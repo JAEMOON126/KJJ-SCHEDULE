@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-30T10:06:19.129Z",
+  "checkedAt": "2026-12-31T04:07:28.094Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 2024年FLOWER GARDEN亚巡首尔场大电影蓝光碟BOX一起珍藏重温花园演唱会的感动 视频对话及字幕翻译",
-      "latestTime": "21分钟前",
-      "updatedAt": "2026-12-30T10:05:41.211Z"
+      "latest": "金在中 💚 261231 #金在中# ins 更新： 今天是2026年的最后一天 这值得感谢的宝贵的一年，一起度过这一",
+      "latestTime": "34分钟前",
+      "updatedAt": "2026-12-31T04:05:39.713Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "【KIM JAE JOONG 20th Anniversary】 OFFICIAL MEMORIAL BOX 「今后，也",
-      "latestTime": "1小时前",
-      "updatedAt": "2026-12-30T10:05:52.296Z"
+      "latest": "LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –」 2",
+      "latestTime": "12-29 17:00",
+      "updatedAt": "2026-12-31T04:05:51.074Z"
     },
     {
       "id": "jj_chaohua",
@@ -55,31 +55,31 @@ window.YT_DATA = {
       "id": "jj_bili",
       "name": "金在中 本人 · B站",
       "url": "https://space.bilibili.com/693071922",
-      "status": "ok",
-      "hasNew": true,
-      "latest": "00:30 【金在中】KIM JAE JOONG 20th Anniversary OFFICIAL MEMORIAL ",
-      "latestTime": "1小时前 · 投稿了视频",
-      "updatedAt": "2026-12-30T10:05:57.329Z"
+      "status": "pending",
+      "note": "打开页面出错：page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"https://space.bilibili.com/693071922/dynamic\", waiting until \"networkidle\"\n",
+      "hasNew": false,
+      "latest": "打开页面出错：page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"https://space.bilibili.com/693071922/dynamic\", waiting until \"networkidle\"\n",
+      "latestTime": null
     },
     {
       "id": "dreamyroad_bili",
       "name": "梦露 DreamyRoad · B站",
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
-      "hasNew": false,
-      "latest": "澳门见！查看图片 金在中_Official 投稿了视频 00:25 【金在中】2027 KIM JAE JOONG J-",
-      "latestTime": "昨天 11:01",
-      "updatedAt": "2026-12-29T04:06:01.890Z"
+      "hasNew": true,
+      "latest": "08:47 【金在中】261231 [独家采访] 首尔林运动会的圣诞老人 金在中采访（中字将尽快更新） sportsch",
+      "latestTime": "1小时前 · 投稿了视频",
+      "updatedAt": "2026-12-31T04:07:11.317Z"
     },
     {
       "id": "jj_instagram",
       "name": "金在中 · Instagram",
       "url": "https://www.instagram.com/jj_1986_jj",
       "status": "ok",
-      "hasNew": false,
-      "latest": "最新帖 DheaiN_n2Jo",
+      "hasNew": true,
+      "latest": "最新帖 DhmQIE4oHGe",
       "latestTime": null,
-      "updatedAt": "2026-12-28T04:06:09.550Z"
+      "updatedAt": "2026-12-31T04:07:18.178Z"
     },
     {
       "id": "jj_weverse",
@@ -96,10 +96,10 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": false,
-      "latest": "2026.12.28EVENT 『JAEJOONG WEDNESDAY PARTY with JAEFANS 2027』",
+      "hasNew": true,
+      "latest": "2026.12.31GOODS JAEFANS 9th Anniversary Goods 予約販売スタート＆デザイン公",
       "latestTime": null,
-      "updatedAt": "2026-12-28T04:06:15.191Z"
+      "updatedAt": "2026-12-31T04:07:23.025Z"
     }
   ]
 };
