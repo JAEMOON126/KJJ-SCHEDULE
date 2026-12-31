@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-31T04:07:28.094Z",
+  "checkedAt": "2026-12-31T10:06:19.134Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 💚 261231 #金在中# ins 更新： 今天是2026年的最后一天 这值得感谢的宝贵的一年，一起度过这一",
-      "latestTime": "34分钟前",
-      "updatedAt": "2026-12-31T04:05:39.713Z"
+      "latest": "金在中 好 【文字翻译：明年也和我一起开心玩耍吧♡】 @iNKODEofficial: 📸[#幕后花絮照#][#Beh",
+      "latestTime": "56分钟前",
+      "updatedAt": "2026-12-31T10:05:41.444Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "LIVE Blu-ray「2026 JAEJOONG ZEPP & HALL LIVE TOUR – 100% –」 2",
-      "latestTime": "12-29 17:00",
-      "updatedAt": "2026-12-31T04:05:51.074Z"
+      "latest": "📸[#幕后花絮照#][#BehindCut#] 请左右滑动查看照片 @金在中_Official 金在中 #KIMJAE",
+      "latestTime": "59分钟前",
+      "updatedAt": "2026-12-31T10:05:52.380Z"
     },
     {
       "id": "jj_chaohua",
@@ -55,11 +55,11 @@ window.YT_DATA = {
       "id": "jj_bili",
       "name": "金在中 本人 · B站",
       "url": "https://space.bilibili.com/693071922",
-      "status": "pending",
-      "note": "打开页面出错：page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"https://space.bilibili.com/693071922/dynamic\", waiting until \"networkidle\"\n",
-      "hasNew": false,
-      "latest": "打开页面出错：page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"https://space.bilibili.com/693071922/dynamic\", waiting until \"networkidle\"\n",
-      "latestTime": null
+      "status": "ok",
+      "hasNew": true,
+      "latest": "00:38 【金在中】2027年大发！ #金在中 #KIMJAEJOONG Copyrights 2026 ⓒ iNKO",
+      "latestTime": "5小时前 · 投稿了视频",
+      "updatedAt": "2026-12-31T10:05:58.057Z"
     },
     {
       "id": "dreamyroad_bili",
@@ -68,15 +68,15 @@ window.YT_DATA = {
       "status": "ok",
       "hasNew": true,
       "latest": "08:47 【金在中】261231 [独家采访] 首尔林运动会的圣诞老人 金在中采访（中字将尽快更新） sportsch",
-      "latestTime": "1小时前 · 投稿了视频",
-      "updatedAt": "2026-12-31T04:07:11.317Z"
+      "latestTime": "7小时前 · 投稿了视频",
+      "updatedAt": "2026-12-31T10:06:02.540Z"
     },
     {
       "id": "jj_instagram",
       "name": "金在中 · Instagram",
       "url": "https://www.instagram.com/jj_1986_jj",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "最新帖 DhmQIE4oHGe",
       "latestTime": null,
       "updatedAt": "2026-12-31T04:07:18.178Z"
@@ -96,7 +96,7 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "2026.12.31GOODS JAEFANS 9th Anniversary Goods 予約販売スタート＆デザイン公",
       "latestTime": null,
       "updatedAt": "2026-12-31T04:07:23.025Z"
