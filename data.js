@@ -1,12 +1,12 @@
 window.YT_DATA = {
-  "checkedAt": "2027-01-01T04:06:20.539Z",
+  "checkedAt": "2027-01-01T10:06:17.314Z",
   "monitored": [
     {
       "id": "jj_weibo",
       "name": "金在中 本人 · 微博",
       "url": "https://weibo.com/u/6519755475",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "［图片 1 张］",
       "latestTime": "2026-1-26",
       "updatedAt": "2027-01-01T04:05:38.367Z"
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 2027和Boss多多见面 //@金在中_Official:在杭州和北京见面吧～金在中 @ENCOOORE_of",
-      "latestTime": "41分钟前",
-      "updatedAt": "2027-01-01T04:05:41.413Z"
+      "latest": "金在中 💚 #金在中# 📸 #梦路饭拍# 270101 JX 2027 TOUR ENCORE CONCERT <C",
+      "latestTime": "1小时前",
+      "updatedAt": "2027-01-01T10:05:40.376Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "【KIM JAE JOONG 20th Anniversary】 OFFICIAL MEMORIAL BOX 「今后，也",
-      "latestTime": "2026-12-30",
-      "updatedAt": "2027-01-01T04:05:52.292Z"
+      "latest": "📸[#幕后花絮照#][#BehindCut#] 请左右滑动查看照片 @金在中_Official 金在中 #KIMJAE",
+      "latestTime": "2026-12-31",
+      "updatedAt": "2027-01-01T10:05:51.302Z"
     },
     {
       "id": "jj_chaohua",
@@ -56,9 +56,9 @@ window.YT_DATA = {
       "name": "金在中 本人 · B站",
       "url": "https://space.bilibili.com/693071922",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "00:06 【金在中】2026️⃣7️⃣ #金在中 #KIMJAEJOONG Copyrights 2026 ⓒ iNK",
-      "latestTime": "13小时前 · 投稿了视频",
+      "latestTime": "19小时前 · 投稿了视频",
       "updatedAt": "2027-01-01T04:05:57.998Z"
     },
     {
@@ -67,9 +67,9 @@ window.YT_DATA = {
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
       "hasNew": true,
-      "latest": "00:16 【金在中】【梦路中字】270101 《BURN&BITE》节目新年祝福 金在中 with KEYVITUP ",
-      "latestTime": "7分钟前 · 投稿了视频",
-      "updatedAt": "2027-01-01T04:06:02.612Z"
+      "latest": "00:16 【金在中】【梦路中字】270101 2027新年福气全拿走🔥 金在中 X KEYVITUP新年问候！| B",
+      "latestTime": "6小时前 · 投稿了视频",
+      "updatedAt": "2027-01-01T10:06:00.849Z"
     },
     {
       "id": "jj_instagram",
@@ -96,7 +96,7 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": true,
+      "hasNew": false,
       "latest": "2027.01.01TOPICS JAEFANS NEWS更新！HAPPY NEW YEAR 2027!【FC限定】",
       "latestTime": null,
       "updatedAt": "2027-01-01T04:06:16.105Z"
