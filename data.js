@@ -1,15 +1,15 @@
 window.YT_DATA = {
-  "checkedAt": "2026-12-31T10:06:19.134Z",
+  "checkedAt": "2027-01-01T04:06:20.539Z",
   "monitored": [
     {
       "id": "jj_weibo",
       "name": "金在中 本人 · 微博",
       "url": "https://weibo.com/u/6519755475",
       "status": "ok",
-      "hasNew": false,
+      "hasNew": true,
       "latest": "［图片 1 张］",
-      "latestTime": "1-26 00:01",
-      "updatedAt": "2026-08-04T03:46:22.476Z"
+      "latestTime": "2026-1-26",
+      "updatedAt": "2027-01-01T04:05:38.367Z"
     },
     {
       "id": "dreamyroad_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 好 【文字翻译：明年也和我一起开心玩耍吧♡】 @iNKODEofficial: 📸[#幕后花絮照#][#Beh",
-      "latestTime": "56分钟前",
-      "updatedAt": "2026-12-31T10:05:41.444Z"
+      "latest": "金在中 2027和Boss多多见面 //@金在中_Official:在杭州和北京见面吧～金在中 @ENCOOORE_of",
+      "latestTime": "41分钟前",
+      "updatedAt": "2027-01-01T04:05:41.413Z"
     },
     {
       "id": "yinfu_weibo",
@@ -37,9 +37,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7836781664",
       "status": "ok",
       "hasNew": true,
-      "latest": "📸[#幕后花絮照#][#BehindCut#] 请左右滑动查看照片 @金在中_Official 金在中 #KIMJAE",
-      "latestTime": "59分钟前",
-      "updatedAt": "2026-12-31T10:05:52.380Z"
+      "latest": "【KIM JAE JOONG 20th Anniversary】 OFFICIAL MEMORIAL BOX 「今后，也",
+      "latestTime": "2026-12-30",
+      "updatedAt": "2027-01-01T04:05:52.292Z"
     },
     {
       "id": "jj_chaohua",
@@ -57,9 +57,9 @@ window.YT_DATA = {
       "url": "https://space.bilibili.com/693071922",
       "status": "ok",
       "hasNew": true,
-      "latest": "00:38 【金在中】2027年大发！ #金在中 #KIMJAEJOONG Copyrights 2026 ⓒ iNKO",
-      "latestTime": "5小时前 · 投稿了视频",
-      "updatedAt": "2026-12-31T10:05:58.057Z"
+      "latest": "00:06 【金在中】2026️⃣7️⃣ #金在中 #KIMJAEJOONG Copyrights 2026 ⓒ iNK",
+      "latestTime": "13小时前 · 投稿了视频",
+      "updatedAt": "2027-01-01T04:05:57.998Z"
     },
     {
       "id": "dreamyroad_bili",
@@ -67,9 +67,9 @@ window.YT_DATA = {
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
       "hasNew": true,
-      "latest": "08:47 【金在中】261231 [独家采访] 首尔林运动会的圣诞老人 金在中采访（中字将尽快更新） sportsch",
-      "latestTime": "7小时前 · 投稿了视频",
-      "updatedAt": "2026-12-31T10:06:02.540Z"
+      "latest": "00:16 【金在中】【梦路中字】270101 《BURN&BITE》节目新年祝福 金在中 with KEYVITUP ",
+      "latestTime": "7分钟前 · 投稿了视频",
+      "updatedAt": "2027-01-01T04:06:02.612Z"
     },
     {
       "id": "jj_instagram",
@@ -96,10 +96,10 @@ window.YT_DATA = {
       "name": "金在中 · 日本官咖",
       "url": "https://jaefans.com/",
       "status": "ok",
-      "hasNew": false,
-      "latest": "2026.12.31GOODS JAEFANS 9th Anniversary Goods 予約販売スタート＆デザイン公",
+      "hasNew": true,
+      "latest": "2027.01.01TOPICS JAEFANS NEWS更新！HAPPY NEW YEAR 2027!【FC限定】",
       "latestTime": null,
-      "updatedAt": "2026-12-31T04:07:23.025Z"
+      "updatedAt": "2027-01-01T04:06:16.105Z"
     }
   ]
 };
