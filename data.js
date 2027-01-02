@@ -1,5 +1,5 @@
 window.YT_DATA = {
-  "checkedAt": "2027-01-02T04:06:15.749Z",
+  "checkedAt": "2027-01-02T10:06:20.107Z",
   "monitored": [
     {
       "id": "jj_weibo",
@@ -17,9 +17,9 @@ window.YT_DATA = {
       "url": "https://weibo.com/u/7830607498",
       "status": "ok",
       "hasNew": true,
-      "latest": "金在中 💚#金在中# 270102『梦路扫图』 1月台历✨💚JJ BIRTHDAY💚 JAEJOONG CALEN",
-      "latestTime": "3小时前",
-      "updatedAt": "2027-01-02T04:05:38.680Z"
+      "latest": "金在中 💚 【梦路中字】261224 #金在中# 油管直播： 与在中一起度过的第23个冬天❄️ | YouTube L",
+      "latestTime": "59分钟前",
+      "updatedAt": "2027-01-02T10:05:39.386Z"
     },
     {
       "id": "yinfu_weibo",
@@ -66,10 +66,10 @@ window.YT_DATA = {
       "name": "梦露 DreamyRoad · B站",
       "url": "https://space.bilibili.com/3493284984916609",
       "status": "ok",
-      "hasNew": false,
-      "latest": "00:16 【金在中】【梦路中字】270101 2027新年福气全拿走🔥 金在中 X KEYVITUP新年问候！| B",
-      "latestTime": "昨天 11:58 · 投稿了视频",
-      "updatedAt": "2027-01-01T10:06:00.849Z"
+      "hasNew": true,
+      "latest": "新增P2~KBS演艺大赏全程正脸cut~ 金在中_DreamyRoad 投稿了视频 08:31 【金在中】【梦路中字】2",
+      "latestTime": "31分钟前",
+      "updatedAt": "2027-01-02T10:06:00.636Z"
     },
     {
       "id": "jj_instagram",
